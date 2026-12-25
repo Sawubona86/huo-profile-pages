@@ -1,6 +1,7 @@
 (() => {
 'use strict'
 const base = 'https://huo-academic-archive.gunspecial14.chatgpt.site'
+const education = '人才培养'
 const home = '学术主页', files = '下载中心', papers = '论文', projects = '科研项目与报告'
 const sections = ['个人简历','教育与工作履历','学术任职',papers,'图书专著',projects,'专利与标准','证书与荣誉','人才培养','教学与课程','会议与讲座','社会服务','学术影响力','总结与申报']
 const pubTypes = ['英文期刊','中文期刊','会议论文','教改论文']
@@ -143,7 +144,7 @@ function recordCard(r) {
     const notes = compact([r.paperType,r.utd==='是'?'UTD24':'',r.unit,r.speaker?'报告人 '+r.speaker:r.paperType==='会议论文'?'报告人待核':''])
     if (notes) body.append(node('p','info',notes))
   } else {
-    if (r.date || r.topic) body.append(node('p','info',compact([r.date,r.topic])))
+    if (r.date || r.topic) body.append(node('p','info',compact([r.date,r.topic,r.unit,r.speaker?'报告人 '+r.speaker:''])))
     if (r.body && r.body!==r.title) body.append(node('p','excerpt',r.body))
   }
   const line = node('div','action')
@@ -206,7 +207,7 @@ function toc() {
     const a = link(s,route(s))
     if (s !== home) {
       const items = bySection.get(s) || []
-      const count = s === files ? items.length : s===projects ? items.filter(r=>r.recordType==='project').length : items.filter(r=>r.kind==='note' && r.recordType!=='summary').length || items.filter(r=>r.kind==='note').length
+      const count = s===files ? items.length : s===projects ? items.filter(r=>r.recordType==='project').length : s===papers ? items.filter(r=>r.citation).length : items.filter(r=>r.kind==='note').length
       if (count) a.append(node('span','count',count))
     }
     if (s===current && !query) a.setAttribute('aria-current','page')
@@ -234,6 +235,9 @@ function overview(box) {
   }
   quick.append(link('全部下载',route(files)))
   box.append(quick)
+  const shortcut=node('div','shortcuts')
+  for (const section of [education,'教学与课程','学术任职','会议与讲座','总结与申报']) shortcut.append(link(section,route(section)))
+  box.append(shortcut)
   const directions = ['b11','b12','b13','b14'].map(k=>byId.get(k)).filter(Boolean)
   if (directions.length) {
     box.append(heading('研究方向',link('科研项目',route(projects))))
@@ -244,6 +248,15 @@ function overview(box) {
       list.append(div)
     }
     box.append(list)
+  }
+  if (byId.has('w5') || byId.has('t6tj')) {
+    box.append(heading(education,link('按培养层次查看',route(education))))
+    const short=node('div','teachingSummary')
+    for(const id of ['w5','t6zju','t6tj']){
+      const r=byId.get(id)
+      if(r)short.append(link(compact([r.title,r.date]),'#record='+r.id),node('p','',r.body))
+    }
+    box.append(short)
   }
   for (const s of ['专利与标准','证书与荣誉']) {
     const images = (bySection.get(s)||[]).filter(r=>r.kind==='note' && linked(r).length>0).slice(0,4)
@@ -275,6 +288,42 @@ const normalize = s => String(s).normalize('NFKC').toLowerCase().trim()
 function searchable(r) {
   return normalize([r.title,r.body,r.source,r.group,r.topic,r.section,r.citation,r.journal,r.authors,r.speaker,r.date,r.code,r.role,r.agency,r.leader,r.program,r.doi,r.utd==='是'?'UTD24':'',r.unit,r.filename].join(' '))
 }
+
+function trainingOverview(box) {
+  const wrap=node('section','study')
+  const bar=node('div','studyTitle')
+  bar.append(node('h3','','分校培养记录'),link('授权查看学生名册',base+'/#archive='+encodeURIComponent(education)+'&login=1','teamlink',true))
+  wrap.append(bar)
+  const z=byId.get('t6zju')
+  if(z)wrap.append(node('p','',z.body))
+  const tj=byId.get('t6tj')
+  if(tj)wrap.append(node('p','',tj.body))
+  const data=Array.from({length:5},(_,i)=>byId.get('edu6t'+i)).filter(Boolean).map(r=>{
+    const fields=/共\s*(\d+)\s*条培养记录。名册填报时，已毕业\s*(\d+)\s*条，已结业\s*(\d+)\s*条，在读\s*(\d+)\s*条，状态待核\s*(\d+)/.exec(r.body)
+    return fields ? [r,...fields.slice(1).map(Number)] : null
+  })
+  if(tj && data.length===5 && data.every(a=>a && a[1]===a.slice(2).reduce((x,y)=>x+y,0))) {
+    const table=node('table','byLevel')
+    table.append(node('caption','','天津大学 2019—2024 级研究生名册（单位为条）'))
+    const head=node('thead'),tr=node('tr'),body=node('tbody')
+    const headings=['层次','合计','毕业','结业','原表在读','待核']
+    for(const h of headings){const th=node('th','',h);th.scope='col';tr.append(th)}
+    head.append(tr)
+    for(const [r,...cells] of data){
+      const row=node('tr'),label=node('th')
+      label.scope='row';label.append(link(r.topic,'#record='+r.id))
+      row.append(label,...cells.map(v=>node('td','',String(v))))
+      body.append(row)
+    }
+    table.append(head,body)
+    wrap.append(table)
+    const tools=node('div','studyTitle')
+    tools.append(node('p','context','点击层次查看出处。不同学校、聘期及名册之间可能重合，请分别引用。'),
+      button('复制表格',()=>copy([['天津大学 2019—2024 级研究生名册（条）'],headings,...data.map(([r,...nums])=>[r.topic,...nums])].map(a=>a.join('\t')).join('\n'))))
+    wrap.append(tools)
+  }
+  box.append(wrap)
+}
 function listPage(box) {
   const matches = query ? normalize(query).split(/\s+/) : []
   const title = query ? '搜索结果' : current
@@ -282,8 +331,10 @@ function listPage(box) {
   const isPapers = !query && current===papers
   const isProjects = !query && current===projects
   const lanes = ['项目名录','研究报告','论文题录','明细','汇总文段','在线资源','附件'].filter(v=>pool.some(r=>lane(r)===v))
-  const selected = (query || current===files) ? '' : lanes.includes(filters.lane) ? filters.lane : lanes[0]
-  const group = selected ? pool.filter(r=>lane(r)===selected) : pool
+  const defaults = isPapers ? '论文题录' : isProjects ? '项目名录' : ''
+  if(!query && current!==files && lanes.length>1)lanes.unshift('全部')
+  const selected = (query || current===files) ? '' : lanes.includes(filters.lane) ? filters.lane : defaults && lanes.includes(defaults) ? defaults : lanes[0]
+  const group = selected && selected!=='全部' ? pool.filter(r=>lane(r)===selected) : pool
   const showPapers = isPapers && selected==='论文题录'
   const controls = node('div','controls')
   const active = []
@@ -325,12 +376,17 @@ function listPage(box) {
     controls.append(local)
   }
   if (query || current===files) option('category','全部栏目',sections.filter(s=>group.some(r=>r.section===s)),(r,v)=>r.section===v)
+  if (!query && !showPapers && current!==files && !isProjects) {
+    const headings=uniq(group.map(r=>r.group)).filter(g=>g!=='成果目录' && g)
+    if(headings.length>1) option('report','资料来源',headings,(r,v)=>r.group===v)
+    if(group.some(r=>r.unit))option('school','单位',uniq(group.map(r=>r.unit)),(r,v)=>r.unit===v)
+  }
   if (showPapers) option('type','论文类别',pubTypes.concat(group.map(r=>r.paperType)).filter(t=>group.some(r=>r.paperType===t)),(r,v)=>r.paperType===v)
   if (selected === '项目名录') {
     option('role','承担角色',group.map(r=>r.role),(r,v)=>r.role===v)
     option('program','项目类别',group.map(r=>r.program),(r,v)=>r.program===v)
     option('status','项目状态',group.map(r=>r.status),(r,v)=>r.status===v)
-  } else if (selected && !showPapers && selected!=='附件') option('topic','所有类型',group.map(r=>r.topic),(r,v)=>r.topic===v)
+  } else if (selected && !showPapers && selected!=='附件') option('topic',current===education?'培养层次或主题':'所有类型',group.map(r=>r.topic),(r,v)=>r.topic===v)
   if (current===files || selected==='附件') option('format','文件类型',group.map(r=>ext(r).toUpperCase()),(r,v)=>ext(r).toUpperCase()===v)
   option('year','全部年份',uniq(group.flatMap(dates)).sort().reverse(),(r,v)=>dates(r).includes(v))
   if (showPapers) {
@@ -342,6 +398,10 @@ function listPage(box) {
   if (group.some(r=>linked(r).length)) option('attachment','附件情况',['有公开附件','无公开附件'],(r,v)=>Boolean(linked(r).length)===(v==='有公开附件'))
   if (active.length) controls.append(button('清除筛选',()=>{filters={lane:selected};limit=20;render()}))
   const list=group.filter(r=>active.every(test=>test(r)))
+  if(!query && current===education) {
+    const top=['w5','annual3036','t6zjuphd','edu6d','edu6p','t6challenge','annual3023','annual3035','edu6b','t6zju','t6tj']
+    list.sort((a,b)=>(top.includes(a.id)?top.indexOf(a.id):30)-(top.includes(b.id)?top.indexOf(b.id):30))
+  }
   if (showPapers || isProjects || ['证书与荣誉','专利与标准','会议与讲座'].includes(current)) list.sort((a,b)=>{
     if (['证书与荣誉','专利与标准'].includes(current)) return Number(!!linked(b).length)-Number(!!linked(a).length)||latest(a,b)
     return latest(a,b)
@@ -349,12 +409,23 @@ function listPage(box) {
   const refs=list.filter(r=>r.citation)
   const copyRefs=button('复制筛选题录（'+refs.length+'）',()=>copy(refs.map((r,i)=>'['+(i+1)+'] '+r.citation).join('\n')),'primary')
   box.append(heading(title, showPapers && refs.length ? copyRefs : null))
+  if (!query && current===education && !active.length) trainingOverview(box)
+  if (!query && current===education) {
+    const topics=node('div','tabs')
+    for(const tag of ['','本科','硕士','博士','博士后','MBA','EMBA','其他专业学位']) {
+      if(tag&&!group.some(r=>r.topic===tag))continue
+      const b=button(tag||'全部',()=>{filters=tag?{topic:tag}:{};limit=20;render()})
+      b.setAttribute('aria-pressed',String((filters.topic||'')===tag))
+      topics.append(b)
+    }
+    box.append(topics)
+  }
   if (selected && lanes.length>1) {
     const tabs=node('div','tabs')
     for (const band of lanes) {
       const b = button(band,()=>{filters={lane:band};limit=20;render()})
       b.setAttribute('aria-pressed',String(band===selected))
-      b.append(node('span','',pool.filter(r=>lane(r)===band).length))
+      b.append(node('span','',band==='全部'?pool.length:pool.filter(r=>lane(r)===band).length))
       tabs.append(b)
     }
     box.append(tabs)
@@ -364,6 +435,13 @@ function listPage(box) {
   if (query) box.append(button('结束搜索',()=>{$('query').value=''; query=''; filters={}; render()}))
   if (controls.childElementCount) box.append(controls)
   const result = node('div','result','共 '+list.length+' 条')
+  if(!query && current!==files){
+    const tools=node('div','resultTools')
+    tools.append(link('查看资料库同栏目',base+'/#archive='+encodeURIComponent(current),'',true))
+    const notes=list.filter(r=>r.kind==='note')
+    if(notes.length && !showPapers)tools.append(button('复制筛选结果',()=>copy(notes.map(r=>r.citation || (r.recordType==='project'?copyText(r):[r.title,r.date,r.body].filter(Boolean).join('　'))).join('\n\n'))))
+    result.append(tools)
+  }
   result.setAttribute('aria-live','polite')
   box.append(result)
   if (!list.length) box.append(node('p','context','暂无匹配资料，请调整关键词或筛选条件。'))
@@ -423,7 +501,7 @@ async function refresh() {
   const currentRequest = new AbortController()
   const timeout = setTimeout(()=>currentRequest.abort(),10500)
   if (!snapshotReady) {
-    fetch('./catalog.json',{credentials:'omit'}).then(res=>res.ok?res.json():Promise.reject()).then(data=>{
+    fetch('./catalog.json?v=6',{credentials:'omit'}).then(res=>res.ok?res.json():Promise.reject()).then(data=>{
       const snapshot = unpack(data)
       mirrored = new Map(snapshot.filter(r=>r.kind==='file').map(r=>[r.id,r]))
       snapshotReady=true
