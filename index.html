@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="浙江大学管理学院霍宝锋教授的学术主页，收录个人履历、论文、科研项目、专利与标准、获奖证书和公开资料。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' https://huo-academic-archive.gunspecial14.chatgpt.site; connect-src 'self' https://huo-academic-archive.gunspecial14.chatgpt.site; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>霍宝锋教授 · 浙江大学管理学院</title>
+  <link rel="icon" href="./favicon.svg">
+  <link rel="stylesheet" href="./profile.css">
+  <script defer src="./profile.js"></script>
+</head>
+<body>
+<a class="skip" href="#reader">跳到正文</a>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="#home" aria-label="霍宝锋教授学术主页"><img src="./favicon.svg" alt="" width="34" height="34">霍宝锋教授</a>
+    <nav aria-label="常用栏目" id="top">
+      <a href="#home">学术主页</a>
+      <a href="#archive=论文">论文</a>
+      <a href="#archive=科研项目与报告">科研项目</a>
+      <a href="#archive=专利与标准">专利与标准</a>
+      <a href="#archive=证书与荣誉">证书与荣誉</a>
+      <a href="#archive=下载中心">下载中心</a>
+    </nav>
+    <a class="manage" href="https://huo-academic-archive.gunspecial14.chatgpt.site/#login=1" target="_blank" rel="noopener noreferrer">上传与维护<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+  </div>
+</header>
+<main class="wrap">
+  <div id="bio">
+    <img class="portrait" src="./huo.jpeg" alt="霍宝锋教授">
+    <div class="identity">
+      <h1>霍宝锋<span lang="en">Baofeng Huo</span></h1>
+      <p>浙江大学管理学院</p>
+      <p id="position">求是特聘教授、博士生导师</p>
+      <div class="heroLinks"><a class="primary" id="cv" href="./cvpdf.pdf" download="霍宝锋教授简历（公开版）.pdf">下载简历 PDF</a><a href="https://person.zju.edu.cn/baofeng/0.html" rel="noopener noreferrer" target="_blank">浙大个人主页<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></div>
+    </div>
+  </div>
+  <div class="bar">
+    <button type="button" id="tocButton" aria-controls="aside" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 12h18M3 19h18"/></svg>目录</button>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="query" type="search" placeholder="搜索全部公开资料" aria-label="搜索全部公开资料" maxlength="140" autocomplete="off"><kbd>/</kbd></label>
+    <div class="sync"><span id="fresh" role="status">读取资料中</span><button type="button" id="refresh" aria-label="刷新公开资料" title="刷新公开资料"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10A8.2 8.2 0 1 0 19 16M20 4v6h-6"/></svg></button></div>
+  </div>
+  <div class="grid">
+    <aside id="aside">
+      <nav aria-label="全部栏目" id="toc"></nav>
+    </aside>
+    <div id="reader" tabindex="-1">
+      <noscript>请允许浏览器运行 JavaScript 以查看分类目录。您也可以直接下载上方的公开简历。</noscript>
+      <div id="content"></div>
+    </div>
+  </div>
+</main>
+<footer class="wrap"><span>霍宝锋教授学术主页</span><a href="#archive=下载中心">下载中心</a><a href="https://huo-academic-archive.gunspecial14.chatgpt.site/" target="_blank" rel="noopener noreferrer">资料库与维护入口</a></footer>
+<dialog id="popup" aria-labelledby="popTitle">
+  <div class="popbar"><span id="popKind"></span><button type="button" id="close" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></div>
+  <div id="popContent"></div>
+</dialog>
+<p id="notice" role="status" hidden></p>
+</body>
+</html>

@@ -1,0 +1,953 @@
+﻿霍宝锋教授公开论文题录
+
+本目录收录 409 条公开题录，依据霍宝锋教授简历、研究所年度工作总结、科研项目进展报告及相关成果材料整理。各类题录按年份倒序排列。
+
+会议论文按会议分别列出，同一题目可能出现多次。所列日期为会期，作者顺序不代表报告人。实际报告人和报告时间请以会议议程为准。
+
+英文期刊（200 条）
+
+2026 年
+
+Yuxiao Ye, Shenyang Jiang, Di Fan, Baofeng Huo, Maggie Wenjing Liu. (2026). Rigidity in crisis: The impact of OHSAS 18001 certification on production repurposing during COVID-19. Production and Operations Management, 35(1), 105–121. https://doi.org/10.1111/poms.14008
+
+Nuno Oliveira, Oliver Schilke, Fabrice Lumineau, Baofeng Huo. (2026). The Influence of Power on Trust in Buyer-Supplier Relationships: An Actor-Partner Interdependence Approach. Production and Operations Management, 35(4), 1285–1312. https://doi.org/10.1177/10591478251371270
+
+Qianqian Liu, Shenyang Jiang, Liangfei Qiu, Baofeng Huo. (2026). Platform competition and adoption heterogeneity: How dockless bike sharing shapes urban air quality. Production and Operations Management, 35(12), 4483–4502.
+
+Yuxiao Ye, Hui Wang, Xingman Li, Baofeng Huo. (2026). Riding the waves of change: impact of buyer M&As on supplier relocation. International Journal of Operations & Production Management, 46(11), 1733–1757.
+
+Jiazhan Gao, Guihong Hua, Lu Yang, Baofeng Huo. (2026). Customer digital-intelligent transformation and suppliers’ new quality productivity: evidence from supply chain spillovers. Transportation Research Part E: Logistics and Transportation Review, 214, 105021.
+
+Minhao Gu, Jiachen Xie, Yanming Zhang, Lu Yang, Baofeng Huo. (2026). Supply chain digitalization and transparency: the privacy calculus perspective. Industrial Management & Data Systems, 126(9), 2712–2737.
+
+X. Liu, Minhao Gu, Baofeng Huo, Y. Zhang. (2026). The effects of digitalization-process integration fit on supply-side resilience: a resource orchestration perspective. Journal of Management Science and Engineering.
+
+Guomeng Zheng, Qianwen Wang, Yu Qin, Zhiyong Zhang, Baofeng Huo, M. Guo. (2026). Organizational learning and digitalization capability: Evidence from Chinese SMEs in dynamic environments. Technovation, 156, 103618.
+
+Qianwen Wang, Miao Hu, Xiaochen Yue, Baofeng Huo. (2026). CSR brings green? The effect of supply chain CSR orientation on green integration and social performance. International Journal of Logistics Research and Applications, 29(7), 905–925.
+
+L. He, X. Zhang, Baofeng Huo, F. Saldanha-da-Gama, Xiaochen Yue. (2026). Targeting Strategy of Pricing and Service Investment in Two-Sided Capacity-Sharing Platforms under Mixed Network Externalities. International Journal of Production Economics, 110123.
+
+Yanlin Li, Lei Fang, Kannan Govindan, Baofeng Huo, Qiaoyun Yun. (2026). Supply chain selection for battery-swapping electric vehicle manufacturers under price-quality competition with battery-charging electric vehicle manufacturers. International Journal of Production Economics, 300, 110101.
+
+Hui Wang, Baofeng Huo, Qianwen Wang, Min Tian. (2026). ESG in supply chain management: a systematic review. International Journal of Production Research, 64(20), 9156–9188.
+
+Baofeng Huo, Lin Miao. (2026). Multi-objective Green Flexible Job Shop Scheduling Optimization Based on Constraint-Aware Transformer Reinforcement Learning. European Journal of Operational Research, 335(2), 553–569.
+
+Xiaochen Yue, Xiling Cui, Qianwen Wang, Baofeng Huo. (2026). Shaping the reality of temporary supply network for humanitarian relief through social media: A quasi-natural field experiment on the socio-technical system. Transportation Research Part E: Logistics and Transportation Review, 209, 104706.
+
+Jiazhan Gao, Guihong Hua, AbidAli Randhawa, Baofeng Huo. (2026). Heterogeneous environmental regulations and carbon emission efficiency in China: A perspective of resource endowment. Energy & Environment, 37(3), 1785–1817.
+
+Huaqing Hu, Shuxiao Sun, Gaoyan Lyu, Baofeng Huo. (2026). Quality and contract design for platform brands under two-sided information asymmetry. International Journal of Production Economics, 299, 110056.
+
+Baofeng Huo, Lin Miao, Sichao Yang, Yaxian Wang. (2026). Pricing leadership and strategic channel choice in instant retail: The role of delivery timeliness and profit allocation. Electronic Commerce Research and Applications, 77, 101593.
+
+Yulei Yang, Qiang Wei, Baofeng Huo. (2026). Robust optimization of pharmaceutical emergency logistics network under dynamic demand. Industrial Management & Data Systems, 1–26.
+
+Jiazhan Gao, Guihong Hua, Kedi Wang, Baofeng Huo. (2026). Green finance and brown firms along the chain: environmental gains, economic pains, and supply-chain transmission. Financial Innovation, 12(1), 18.
+
+Siyu Li, Mengqiu Guo, Baofeng Huo. (2026). Be proactive or stick to rules? How goodwill and capacity trust influence proactive and template-based information sharing and innovation. Journal of Business & Industrial Marketing, 41(1), 58–78.
+
+Jiazhan Gao, Guihong Hua, Randhawa Abidali, Baofeng Huo, Famanta Mahamane, Zilian Li. (2026). The impact of green low-carbon finance on smog reduction and carbon mitigation: evidence from a spatial panel simultaneous equations model. International Journal of Urban Sciences, 30(1), 28–61.
+
+Chengjie Gao, Jiazhan Gao, Guihong Hua, Baofeng Huo, Xiaojing Liu. (2026). Exploring the Mechanisms and Spatial Effects of the Digital Economy on China's Economic Transformation and Development. Asian‐Pacific Economic Literature.
+
+M. Nazam, M. Hashim, Baofeng Huo, M. Asif, M. A. Iqbal. (2026). Modeling the Key Enablers of Industry 5.0 and Circular Supply Chain: A Way-Forward Towards Sustainable Development. Business Strategy and the Environment.
+
+Xingze Zhao, Yuxiao Ye, Yiting Han, Baofeng Huo. (2026). Impact of informality on operational security in emerging markets. International Journal of Production Economics, 291, 109716.
+
+Yiran Chen, Bo Li, Baofeng Huo. (2026). Does buyer digitalization boost supplier efficiency? The role of supplier absorption capacity and common institutional investors. International Journal of Operations & Production Management, 1–25.
+
+Minhao Gu, Peizhi Zhang, Rui Chang, Waifong Boh, Baofeng Huo. (2026). The Impact of Blockchain Implementation on Received and Provided Trade Credit. IEEE Transactions on Engineering Management, 73, 467–480.
+
+Cong Liu, Jie Liu, Jun Yang, Baofeng Huo. (2026). Bedfellows? Managerial Optimism and Optimistic Alignment in Collaborative Innovation. IEEE Transactions on Engineering Management, 73, 200–212.
+
+Yaxian Wang, Minhao Gu, Baofeng Huo, Hongke Zhao. (2026). How do crowdfunding models impact crowdfunding performance? The mediating role of backers’ ambiguity and herding effects. Information & Management, 63(1), 104265.
+
+Baofeng Huo, Lin Miao, Wanxian Wu. (2026). Channel Encroachment and Information Sharing Strategy: A Game-Theoretic Equilibrium Analysis of Fresh Agricultural Product Supply Chain. Sage Open, 16(4).
+
+2025 年
+
+Qianen Wang, Qi Qin, Yanqing Xu, Chunyi Xiao, Baofeng Huo. (2025). The impact of technical systems on supply chain digitalization: The moderating role of social systems. Journal of Digital Management, 1(1), 20.
+
+Xiaochen Yue, Baofeng Huo, Min Tian. (2025). The impact of contract design on contract ineffectiveness: a moderated moderation model of interpretive uncertainty and IT capability. Journal of Business & Industrial Marketing, 40(12), 2261–2275.
+
+Baofeng Huo, Zhiyong Zhang, Mengqiu Guo, Yuxiao Ye, Xiaoqi Lyu, Guomeng Zheng. (2025). Total Supply Chain Management (TSCM): the face (CSISO) model. Journal of Digital Management, 1(1), 1–26.
+
+Jiazhan Gao, Xiaojing Liu, Baofeng Huo. (2025). A study on the impact mechanism and spatial spillover effects of green finance policies on rural clean energy deficiency. Economic Change and Restructuring, 58(5), 1–35.
+
+Huan He, Yuanzhu Zhan, Baofeng Huo, Yufeng Zhang, Xiaojie Shi. (2025). The impact of national centralized drug procurement policy on firm performance: Evidence from Chinese pharmaceutical firms. Transportation Research Part E: Logistics and Transportation Review, 200, 104225.
+
+Siyu Li, Xing Shen, Lu Yang, Baofeng Huo. (2025). Painting a rosy picture? The impact of supply chain rich media vision communication on economic performance: The signaling theory perspective. IEEE Transactions on Engineering Management.
+
+Lu Yang, Yanming Zhang, Baofeng Huo, Min Tian. (2025). The impact of digital transformation on new quality productivity: a moderating analysis based on the socio-technical system theory. Industrial Management & Data Systems, 125(12), 3179–3198.
+
+Xiaoqi Lyu, Baofeng Huo, Min Tian. (2025). The effect of blockchain implementation on supply chain disputes. International Journal of Production Economics, 109708.
+
+Jiazhan Gao, Guihong Hua, Baofeng Huo. (2025). Green Finance Policies for Mitigating Energy Accessibility Inadequacies in China: Empirical Insights from a Supply Chain Management Perspective. IEEE Transactions on Engineering Management, 72, 2381–2391.
+
+Xiling Cui, Yang Lei, Baofeng Huo, Paul Benjamin Lowry, Xuan Yang. (2025). Uncovering the effects of non-hedonic social media use on knowledge workers’ depression through the conservation of resources theory. Information & Management, 62(4), 104121.
+
+Liwei Pan, Baofeng Huo, Xianpei Hong. (2025). Blockchain traceability and agri-food appeal: A task-technology fit perspective. Food Quality and Preference, 126, 105400.
+
+Li Wang, Yuxiao Ye, Baofeng Huo. (2025). Spillover of bad publicity: Effect of negative ESG coverage in supply chains on firm performance. International Journal of Production Economics, 109654.
+
+Yubing Yu, Xiuru Zhang, Qianwen Wang, Baofeng Huo. (2025). The impact of social media strategy on manufacturing and delivery flexibility: the moderating role of environment dynamism. Journal of Manufacturing Technology Management.
+
+Miao Hu, Kedi Wang, Shenyang Jiang, Baofeng Huo, Andy C. L. Yeung. (2025). Self-reliance or dependence? patterns of information technology use on innovation performance. International Journal of Production Research, 63(7), 2556–2576.
+
+Lu Yang, Baofeng Huo, Jose A. D. Machuca, Rafaela Alfalla-Luque, Minhao Gu. (2025). Leveraging social capital to build the cumulative triple-A supply chain sand cone model. International Journal of Physical Distribution & Logistics Management, 55(2), 130–153.
+
+Peng Li, Xinru Zhu, Xiaoshan Li, Baofeng Huo. (2025). Research on mitigating popularity bias in federal recommendation based on users’ behavior. The Journal of Supercomputing, 81(4), 1–21.
+
+Jiazhan Gao, Guihong Hua, Baofeng Huo. (2025). Green Climate Finance Development and Environmental Air Quality Improvement: Unveiling the Role of Green Technological Progress and Industrial Symbiotic Agglomeration. Business Strategy and the Environment, 34(2), 1669–1690.
+
+Jiazhan Gao, Guihong Hua, Baofeng Huo. (2025). Turning “green” into “gold”: A study on the impact of green finance pilot zone policy on energy carbon emission efficiency. Sustainable Development, 33(1), 129–143.
+
+Jiazhan Gao, Guihong Hua, Baofeng Huo, AbidAli Randhawa, Zilian Li. (2025). Pilot policies for low-carbon cities in China: a study of the impact on green finance development and energy carbon efficiency. Climate Policy, 25(1), 137–152.
+
+Mengqiu Guo, Minhao Gu, Baofeng Huo. (2025). The impacts of automation and augmentation AI use on physicians’ performance: an ambidextrous perspective. International Journal of Operations & Production Management, 45(1), 114–151.
+
+Longfei He, Xiao Zhang, Baofeng Huo, Yang Zhang. (2025). Platform pricing and blockchain adoption for capacity sharing with cross-network externality and supply risk. Annals of Operations Research, 344(2), 793–823.
+
+Lina Ma, Zhijie Tao, Qiang Wei, Baofeng Huo. (2025). Cooperate with aggregation platform or not? Optimal decision for the on-demand ride service platform. Research in Transportation Business & Management, 59, 101251.
+
+Yiran Chen, Bo Li, Baofeng Huo. (2025). Building operational resilience through digitalization: The roles of supply chain network position. Technological Forecasting & Social Change, 211, 123918.
+
+2024 年
+
+Qian Wang, Shenyang Jiang, Eric W. T. Ngai, Baofeng Huo. (2024). Vendor selection in the wake of data breaches: A longitudinal study. Journal of Operations Management, 70(4), 568–599. https://doi.org/10.1002/joom.1294
+
+Shenyang Jiang, Huan He, Xiaowei Liu, Baofeng Huo. (2024). Public utility obstacles and labor productivity growth: The moderating effect of national culture. Journal of Operations Management, 70(6), 904–932.
+
+Yuxiao Ye, Yiting Han, Baofeng Huo. (2024). The liability of foreignness and operational security: evidence from emerging markets. International Journal of Operations & Production Management. https://doi.org/10.1108/IJOPM-04-2023-0264
+
+Xi Zhang, Rui Chang, Minhao Gu, Baofeng Huo. (2024). Blockchain implementation and shareholder value: a complex adaptive systems perspective. International Journal of Operations & Production Management, 44(3), 666–698.
+
+Jiazhan Gao, Guihong Hua, Baofeng Huo, Randhawa AbidAl. (2024). Market-incentivized environmental regulation, industrial agglomeration and the effects on carbon shadow price: evidence from China’s local pilot policies for carbon market construction. The Singapore Economic Review, 1–24.
+
+Jiazhan Gao, Guihong Hua, Randhawa AbidAl, Baofeng Huo, Zilian Li. (2024). Towards a Green Digital City: Digital Economy, Digital Innovation, and Urban Haze Pollution. Journal of Urban Technology, 1–33.
+
+Jiazhan Gao, Guihong Hua, Baofeng Huo. (2024). Digital Technology, Green Innovation, and High-Quality Economic Development: Mechanism Analysis and Empirical Evidence. Journal of the Knowledge Economy. https://doi.org/10.1007/s13132-024-02355-4
+
+Huan He, Yuxiao Ye, Baofeng Huo. (2024). Can employee training facilitate production repurposing in crises? An ability-motivation-opportunity perspective. International Journal of Production Economics, 109444.
+
+Xueyuan Liu, Lingli Luo, Qi Liu, Temulen Erdenebileg, Baofeng Huo. (2024). The impact of agile supply chain strategy on manufacturers’ ambidextrous innovation—the role of relational governance and information technology capability. Operations Management Research, 1–18.
+
+Qianwen Wang, Xu Liu, Miao Hu, Baofeng Huo. (2024). A reductionistic or holistic approach? The impacts of fit patterns of supplier and customer integration on company and supply chain performance. International Journal of Production Economics, 273, 109265.
+
+Jiazhan Gao, Guihong Hua, Baofeng Huo. (2024). Green finance policies, financing constraints and corporate ESG performance: insights from supply chain management. Operations Management Research, 1–15.
+
+Guomeng Zheng, Muhammad Zia Ul Haq, Baofeng Huo, Yanming Zhang, Xiaochen Yue. (2024). Leveraging intellectual capital for building a supply chain circular economy system: A knowledge-based view. International Journal of Production Economics, 272, 109225.
+
+Lu Yang, Baofeng Huo, Yuxiao Ye. (2024). The impact of IT use on supply chain coordination: the moderating role of environmental uncertainty. Journal of Business & Industrial Marketing, 39(8), 1809–1826.
+
+Ning Xu, Baofeng Huo, Yuxiao Ye. (2024). The impact of supply chain pressure on cross-functional green integration and environmental performance: an empirical study from Chinese firms. Operations Management Research, 1–23.
+
+Jiazhan Gao, Guihong Hua, Baofeng Huo. (2024). Source reduction and innovation: Can sustainable finance assist in mitigating haze pollution? Journal of Cleaner Production, 449, 141772.
+
+Zubair Akram, Saima Ahmad, Umair Akram, Abdul Gaffar Khan, Baofeng Huo. (2024). Bearing the brunt: a daily diary examination of abusive supervision and the sustaining role of coworkers’ support. International Journal of Conflict Management, 5(5), 991–1013.
+
+Miao Hu, Shenyang Jiang, Baofeng Huo. (2024). The impacts of supply visibility and demand visibility on product innovation: the mediating role of supply chain integration. The International Journal of Logistics Management, 35(2), 456–482.
+
+Yong Wu, Bill Wang, Baofeng Huo. (2024). Sustainability challenges of last-mile logistics and transition to online grocery retailing in sparsely populated areas. Industrial Management & Data Systems. https://doi.org/10.1108/IMDS-02-2024-0131
+
+Kedi Wang, Baofeng Huo, Min Tian, and Andy C. L. Yeung. (2024). Revisiting the interplay of trust and contracts: The roles of technological turbulence and dependence disadvantage. Journal of Purchasing and Supply Management, 100895.
+
+Baofeng Huo, Dan Li, Minhao Gu. (2024). The impact of supply chain resilience on customer satisfaction and financial performance: A combination of contingency and configuration approaches. Journal of Management Science and Engineering, 9(1), 38–52.
+
+Zhiyong Zhang, Hongke Zhao, Baofeng Huo, Ming He. (2024). Free trial or no free trial: Optimal policy of electronic products with positive and negative network effects. Omega, 125, 103022.
+
+2023 年
+
+Shenyang Jiang, Andy C. L. Yeung, Zhaojun Han, Baofeng Huo. (2023). The effect of customer and supplier concentrations on firm resilience during the COVID-19 pandemic: Resource dependence and power balancing. Journal of Operations Management, 69(3), 497–518. https://doi.org/10.1002/joom.1236
+
+Faheem Akhtar, Qianwen Wang, Baofeng Huo. (2023). The effect of relational investments on supply chain quality integration: protection or constraint of legal bonds? International Journal of Quality & Reliability Management, 41(3), 879–900.
+
+Baofeng Huo, Huan He, Min Tian. (2023). Conflict management strategies and their relationships with exchange performance in supply chains. International Journal of Physical Distribution & Logistics Management, 53(10), 1217–1239.
+
+Yanming Zhang, Baofeng Huo, Jing Liu, Fei Dai, Mingu Kang. (2023). Understanding the impact of buyer extra-role behavior on supply-side operational transparency: A serial mediation model. International Journal of Production Economics, 266, 109041.
+
+Faheem Akhtar, Qianwen Wang, Baofeng Huo. (2023). The effect of human resource strategy on green supply chain integration: the moderating role of information systems and mutual trust. Industrial Management & Data Systems, 123(8), 2194–2215.
+
+Yubing Yu, Jiawei Xu, Baofeng Huo, Justin Zuopeng Zhang, Yanhong Cao. (2023). The impact of supply chain social responsibility on sustainable performance. Journal of Cleaner Production, 385, 135666.
+
+Qianwen Wang, Xu Liu, Baofeng Huo, Xiande Zhao. (2023). Economic or relational first? Establishing the competitiveness of third-party logistics information sharing by devoting specific assets and mutual trust. International Journal of Production Economics, 261, 108869.
+
+Siyu Li, Baofeng Huo, Qiang Wang. (2023). The impact of buyer-supplier communication on performance: A contingency and configuration approach. International Journal of Production Economics, 257, 108761.
+
+Baofeng Huo, Xu Liu, Siyu Li. (2023). The impact of justice on information sharing and innovation performance: a social exchange theory perspective. Journal of Business & Industrial Marketing, 38(11), 2519–2532.
+
+Shaoling Fu, Guangyao He, Qianwen Wang, Baofeng Huo, Yalan Ding. (2023). Power use, cooperative behavior and alliance performance: evidence from contract farming supply chains in China. Industrial Management & Data Systems, 123(3), 794–820.
+
+Divya Choudhary, Ajay Kumar, Baofeng Huo. (2023). Examination of sustainability risk in freight shipping based on the theory of planned behavior with temporal analysis. Transportation Research Part E: Logistics and Transportation Review, 176, 103–191.
+
+Chunguang Bai, Kannan Govindan, Baofeng Huo. (2023). The contingency effects of dependence relationship on supply chain information sharing and agility. International Journal of Logistics Management, 34(6), 1808–1832.
+
+Faheem Akhtar, Baofeng Huo, Qianwen Wang. (2023). Embracing green supply chain collaboration through technologies: the bridging role of advanced manufacturing technology. Journal of Business & Industrial Marketing, 38(12), 2626–2642.
+
+Minhao Gu, Yanming Zhang, Dan Li, Baofeng Huo. (2023). The effect of high-involvement human resource management practices on supply chain resilience and operational performance. Journal of Management Science and Engineering, 8(2), 176–190.
+
+Mengqiu Guo, Minhao Gu, Yingchun Gu, Jinyun Zhu, Baofeng Huo, Dongwei Wang. (2023). The impacts of the combination service model of cardiac rehabilitation on patient outcomes: evidence from a hospital experience. Biotechnology and Genetic Engineering Reviews.
+
+Samuel Fosso Wamba, Maciel M. Queiroz, Kim Hua Tan, Baofeng Huo. (2023). Guest editorial: Digital transformation strategy and impacts during emergency situations. Industrial Management & Data Systems, 123(1), 1–9.
+
+2022 年
+
+Zhaojun Han, Robert B. Handfield, Baofeng Huo, Yu Tian. (2022). Effects of power use in buyer-supplier relationships: The moderating role of communication. Industrial Marketing Management, 102, 45–57.
+
+Baofeng Huo, Beifen Wang, Zhibao Li. (2022). How to deal with technological turbulence for improving innovation performance. Technology Analysis & Strategic Management, 36(3), 549–562.
+
+Baofeng Huo, Mengqiu Guo, Min Tian. (2022). The impact of supply chain specific investments on firms' market performance: The mediating role of innovation. Journal of Business & Industrial Marketing, 38(1), 208–222.
+
+Siyu Li, Kedi Wang, Baofeng Huo, Xiande Zhao, Xiling Cui. (2022). The impact of cross-functional coordination on customer coordination and operational performance: An information processing view. Industrial Management & Data Systems, 122(1), 167–193.
+
+Min Tian, Baofeng Huo, Yu Tian. (2022). The effect of power use on specific investments: The moderating role of interdependence structure. International Journal of Physical Distribution & Logistics Management, 52(2), 170–189.
+
+Lu Yang, Baofeng Huo, Minhao Gu. (2022). The impact of information sharing on supply chain adaptability and operational performance. International Journal of Logistics Management, 33(2), 590–619.
+
+Yuxiao Ye, Mohammed Ali Suleiman, Baofeng Huo. (2022). Impact of just-in-time (JIT) on supply chain disruption risk: The moderating role of supply chain centralization. Industrial Management & Data Systems, 122(7), 1665–1685.
+
+Min Zhang, Xiande Zhao, Baofeng Huo, Barbara Flynn. (2022). The impact of power and relationship commitment on customer integration: A replication and extension. International Journal of Physical Distribution & Logistics Management, 52(3), 238–260.
+
+Yanming Zhang, Baofeng Huo, Mark H. Haney, MinguZhang Kang. (2022). The effect of buyer digital capability advantage on supplier unethical behavior: A moderated mediation model of relationship transparency and relational capital. International Journal of Production Economics, 253, 108603.
+
+Yanming Zhang, Minhao Gu, Baofeng Huo. (2022). Antecedents and consequences of supply chain agility: a competence-capability-performance paradigm. Journal of Business & Industrial Marketing, 38(5), 1087–1100.
+
+Xiaochen Yue, Baofeng Huo, Yuxiao Ye. (2022). The impact of coercive pressure and ethical responsibility on cross-functional green management and firm performance. Journal of Business & Industrial Marketing, 38(5), 1015–1028.
+
+Yuxiao Ye, Lu Yang, Baofeng Huo, Xiande Zhao. (2022). The impact of supply chain social capital on supply chain performance: a longitudinal analysis. Journal of Business & Industrial Marketing, 38(5), 1176–1190.
+
+Rong Wu, Baofeng Huo, Yubing Yu, Zuopeng Zhang. (2022). Quality and green management for operational and environmental performance: relational capital in supply chain management. International Journal of Logistics Research and Applications, 25(4-5), 471–492.
+
+Wei Wang, Zhen He, Min Zhang, Baofeng Huo. (2022). Well begun is half done: Toward an understanding of predictors for initial training transfer. European Management Journal, 40(2), 247–257.
+
+Siyu Li, Qiang Zhou, Baofeng Huo, Xiande Zhao. (2022). Environmental uncertainty, relationship commitment, and information sharing: the social exchange theory and transaction cost economics perspectives. International Journal of Logistics Research and Applications, 1–25.
+
+Siyu Li, Baofeng Huo, Zhaojun Han. (2022). A literature review towards theories and conceptual models of empirical studies on supply chain integration and performance. International Journal of Production Economics, 250, 108625.
+
+Baofeng Huo, R. Liu, Min Tian. (2022). The bright side of dependence asymmetry: Mitigating power use and facilitating relational ties. International Journal of Production Economics, 251, 108542.
+
+2021 年
+
+Lu Yang, Baofeng Huo, Min Tian, Zhaojun Han. (2021). The impact of digitalization and inter-organizational technological activities on supplier opportunism: The moderating role of relational ties. International Journal of Operations & Production Management, 41(7), 1085–1118.
+
+Minhao Gu, Lu Yang, Baofeng Huo. (2021). The impact of information technology usage on supply chain resilience and performance: An ambidexterous view. International Journal of Production Economics, 232, 107956.
+
+Baofeng Huo, Mengqiu Guo. (2021). How does an aerotropolis integrate? A case from zhengzhou airport economy zone. Logistics, 5(2), 26.
+
+Baofeng Huo, Kedi Wang, Yanming Zhang. (2021). The impact of leadership on supply chain green strategy alignment and operational performance. Operations Management Research, 14(1-2), 152–165.
+
+Ting Kong, Taiwen Feng, Baofeng Huo. (2021). Green supply chain integration and financial performance: A social contagion and information sharing perspective. Business Strategy and the Environment, 30(5), 2255–2270.
+
+Baile Lu, Qihui Gong, Baofeng Huo, Weihua Zhou. (2021). Coping with the bullwhip effect using inventory or cash: An environment-behavior-performance paradigm. Journal of Systems Science and Systems Engineering, 30(2), 215–235.
+
+Mohammed Ali Suleiman, Baofeng Huo, Yuxiao Ye. (2021). Linking supplier jit to flexibility performance: The moderating impact of advanced manufacturing technology and human resource empowerment. Industrial Management & Data Systems, 121(11), 2237–2253.
+
+Min Tian, Baofeng Huo, Youngwon Park, Mingu Kang. (2021). Enablers of supply chain integration: A technology-organization-environment view. Industrial Management & Data Systems, 121(8), 1871–1895.
+
+Kedi Wang, Baofeng Huo, Min Tian. (2021). How to protect specific investments from opportunism: A moderated mediation model of customer integration and transformational leadership. International Journal of Production Economics, 232, 107938.
+
+Yubing Yu, Baofeng Huo, Zuopeng Zhang. (2021). Impact of information technology on supply chain integration and company performance: Evidence from cross-border e-commerce companies in china. Journal of Enterprise Information Management, 34(1), 460–489.
+
+Huiying Zhang, Man Yang, Baofeng Huo. (2021). The impact of empowerment-focused human resource management on relationship learning and innovation. Industrial Management & Data Systems, 121(8), 1767–1783.
+
+Yuejun Zhang, Yafang Sun, Baofeng Huo. (2021). The optimal product pricing and carbon emissions reduction profit allocation of cet-covered enterprises in the cooperative supply chain. Annals of Operations Research, 329, 871–899.
+
+Zhaojun Han, Baofeng Huo, Xiande Zhao. (2021). Backward supply chain information sharing: Who does it benefit? Supply Chain Management: An International Journal.
+
+2020 年
+
+Qianwen Wang, Baofeng Huo, Xiande Zhao. (2020). What makes logistics integration more effective? Governance from contractual and relational perspectives. Journal of Business Logistics, 41(3), 259–281.
+
+Yuxiao Ye, Andy C. L. Yeung, Baofeng Huo. (2020). Maintaining stability while boosting growth? The long-term impact of environmental accreditations on firms' financial risk and sales growth. International Journal of Operations & Production Management, 40(12), 1829–1856.
+
+Haozhe Chen, Yao Jin, Baofeng Huo. (2020). Understanding logistics and distribution innovations in china. International Journal of Physical Distribution & Logistics Management, 50(3), 313–322.
+
+Zhaojun Han, Baofeng Huo. (2020). The impact of green supply chain integration on sustainable performance. Industrial Management & Data Systems, 120(4), 657–674.
+
+Muhammad Zia Ul Haq, Minhao Gu, Baofeng Huo. (2020). Enhancing supply chain learning and innovation performance through human resource management. Journal of Business & Industrial Marketing, 36(3), 552–568.
+
+Baofeng Huo, Muhammad Zia Ul Haq, Minhao Gu. (2020). The impact of information sharing on supply chain learning and flexibility performance. International Journal of Production Research, 59(5), 1411–1434.
+
+Shenyang Jiang, Zhaojun Han, Baofeng Huo. (2020). Patterns of it use: The impact on green supply chain management and firm performance. Industrial Management & Data Systems, 120(5), 825–843.
+
+Mingu Kang, Gukseong Lee, David W. Hwang, Jiang Wei, Baofeng Huo. (2020). Effects of cross-functional integration on NPD success: Mediating roles of customer and supplier involvement. Total Quality Management & Business Excellence, 1–17.
+
+Ying Luo, Qiang Wei, Qihui Ling, Baofeng Huo. (2020). Optimal decision in a green supply chain: Bank financing or supplier financing. Journal of Cleaner Production, 271, 122090.
+
+Lu Yang, Baofeng Huo. (2020). Doctoral dissertations in supply chain management: A review of chinese contributions from 1995 to 2019. The International Journal of Logistics Management, 32(2), 479–509.
+
+Yubing Yu, Min Zhang, Baofeng Huo. (2020). The impact of relational capital on green supply chain management and financial performance. Production Planning & Control, 32(10), 861–874.
+
+2019 年
+
+Xiling Cui, Baofeng Huo, Yang Lei, Qiang Zhou. (2019). The influence of team social media usage on individual knowledge sharing and job performance from a cross-level perspective. International Journal of Operations & Production Management, 40(5), 553–573.
+
+Baofeng Huo, Min Tian, Yu Tian, Qiyuan Zhang. (2019). The dilemma of inter-organizational relationships: Dependence, use of power and their impacts on opportunism. International Journal of Operations & Production Management, 39(1), 2–23.
+
+Baofeng Huo, Muhammad Zia Ul Haq, Minhao Gu. (2019). The impact of IT application on supply chain learning and service performance. Industrial Management & Data Systems, 120(1), 1–20.
+
+Baofeng Huo, Minhao Gu, Zhiqiang Wang. (2019). Green or lean? A supply chain approach to sustainable performance. Journal of Cleaner Production, 216, 152–166.
+
+Baofeng Huo, Yuxiao Ye, Xiande Zhao, Kaihang Zhu. (2019). Supply chain quality integration: A taxonomy perspective. International Journal of Production Economics, 207, 236–246.
+
+Siyu Li, Xiling Cui, Baofeng Huo, Xiande Zhao. (2019). Information sharing, coordination and supply chain performance. Industrial Management & Data Systems, 119(5), 1046–1071.
+
+Gaoyan Lyu, Lihua Chen, Baofeng Huo. (2019). The impact of logistics platforms and location on logistics resource integration and operational performance. The International Journal of Logistics Management, 30(2), 549–568.
+
+Nan Shang, Chengjin Ye, Yi Ding, Teng Tu, Baofeng Huo. (2019). Risk-based optimal power portfolio methodology for generation companies considering cross-region generation right trade. Applied Energy, 254, 113511.
+
+Anto Verghese, Xenophon Koufteros, Baofeng Huo. (2019). Leveraging customer benevolence for resilience: A supplier perspective. International Journal of Physical Distribution & Logistics Management, 49(7), 727–748.
+
+Qiang Wei, Sheng Li, Xinyu Gou, Baofeng Huo. (2019). Joint optimal decision of the shared distribution system through revenue-sharing and cooperative investment contracts. Industrial Management & Data Systems, 119(3), 578–612.
+
+Yubing Yu, Baofeng Huo. (2019). The impact of environmental orientation on supplier green management and financial performance: The moderating role of relational capital. Journal of Cleaner Production, 211, 628–639.
+
+Yuanzhu Zhan, Kim Hua Tan, Baofeng Huo. (2019). Bridging customer knowledge to innovative product development: A data mining approach. International Journal of Production Research, 57(20), 6335–6350.
+
+Yubing Yu, Baofeng Huo. (2019). The impact of relational capital on supplier quality integration and operational performance. Total Quality Management & Business Excellence, 30(11-12), 1282–1301.
+
+Yubing Yu, Min Zhang, Baofeng Huo. (2019). The impact of supply chain quality integration on green supply chain management and environmental performance. Total Quality Management & Business Excellence, 30(9-10), 1110–1125.
+
+Min Zhang, Hangfei Guo, Baofeng Huo, Xiande Zhao, Jianbo Huang. (2019). Linking supply chain quality integration with mass customization and product modularity. International Journal of Production Economics, 207, 227–235.
+
+Yanming Zhang, Xiande Zhao, Baofeng Huo. (2019). The impacts of intra-organizational structural elements on supply chain integration. Industrial Management & Data Systems, 119(5), 1031–1045.
+
+2018 年
+
+Baofeng Huo, Barbara B. Flynn, Xiande Zhao. (2018). Les configurations de pouvoir au sein de la chaîne d’approvisionnement et leur lien avec les performances. Logistique & Management, 26(2), 116–138.
+
+Shaoling Fu, Zhiwei Li, Bill Wang, Zhaojun Han, Baofeng Huo. (2018). Cooperative behavior between companies and contract farmers in chinese agricultural supply chains. Industrial Management & Data Systems, 118(5), 1033–1051.
+
+Baofeng Huo, Minhao Gu, Zhiqiang Wang. (2018). Supply chain flexibility concepts, dimensions and outcomes: An organisational capability perspective. International Journal of Production Research, 56(17), 5883–5903.
+
+Baofeng Huo, Minhao Gu, Bin Jiang. (2018). China-related POM research: Literature review and suggestions for future research. International Journal of Production Economics, 203, 134–153.
+
+Baofeng Huo, Yuxiao Ye, Xiande Zhao, Jiang Wei, Zhongsheng Hua. (2018). Environmental uncertainty, specific assets, and opportunism in 3PL relationships: A transaction cost economics perspective. International Journal of Production Economics, 203, 154–163.
+
+Mingu Kang, Ma Ga Yang, Youngwon Park, Baofeng Huo. (2018). Supply chain integration and its impact on sustainability. Industrial Management & Data Systems, 118(9), 1749–1765.
+
+Xenophon Koufteros, Alan Mackleprang, Benjamin T. Hazen, Baofeng Huo. (2018). Structured literature reviews on strategic issues in SCM and logistics part 1. International Journal of Physical Distribution & Logistics Management, 48(3), 202–204.
+
+Siyu Li, Xiande Zhao, Baofeng Huo. (2018). Supply chain coordination and innovativeness: A social contagion and learning perspective. International Journal of Production Economics, 205, 47–61.
+
+Bill Wang, Yuanfei Kang, Paul Childerhouse, Baofeng Huo. (2018). Service supply chain integration: The role of interpersonal relationships. Industrial Management & Data Systems, 118(4), 828–849.
+
+Bill Wang, Yuanfei Kang, Paul Childerhouse, Baofeng Huo. (2018). Interpersonal and inter-organizational relationship drivers of supply chain integration. Industrial Management & Data Systems, 118(6), 1170–1191.
+
+Yuxiao Ye, Baofeng Huo, Min Zhang, Bill Wang, Xiande Zhao. (2018). The impact of modular designs on new product development outcomes: The moderating effect of supply chain involvement. Supply Chain Management: An International Journal, 23(5), 444–458.
+
+Yubing Yu, Baofeng Huo. (2018). Supply chain quality integration: Relational antecedents and operational consequences. Supply Chain Management: An International Journal, 23(3), 188–206.
+
+2017 年
+
+Baofeng Huo, Barbara B. Flynn, Xiande Zhao. (2017). Supply chain power configurations and their relationship with performance. Journal of Supply Chain Management, 53(2), 88–111.
+
+Sunil Babbar, Ravi S. Behara, Xenophon A. Koufteros, Baofeng Huo. (2017). Emergence of asia and australasia in operations management research and leadership. International Journal of Production Economics, 184, 80–94.
+
+Shaoling Fu, Zhaojun Han, Baofeng Huo. (2017). Relational enablers of information sharing: Evidence from chinese food supply chains. Industrial Management & Data Systems, 117(5), 838–852.
+
+Baofeng Huo, Qianwen Wang, Xiande Zhao, Zhongsheng Hua. (2017). Barriers to third-party logistics integration: Empirical evidence from china. Industrial Management & Data Systems, 117(8), 1738–1760.
+
+Baofeng Huo, Chen Liu, Haozhe Chen, Xiande Zhao. (2017). Dependence, trust, and 3PL integration: An empirical study in china. International Journal of Physical Distribution & Logistics Management, 47(9), 927–948.
+
+Yinan Qi, Baofeng Huo, Zhiqiang Wang, Hoi Yan Jeff Yeung. (2017). The impact of operations and supply chain strategies on integration and performance. International Journal of Production Economics, 185, 162–174.
+
+2016 年
+
+Baofeng Huo, Zhaojun Han, Daniel Prajogo. (2016). Antecedents and consequences of supply chain information integration: A resource-based view. Supply Chain Management: An International Journal, 21(6), 661–677.
+
+Baofeng Huo, Zhiqiang Wang, Yu Tian. (2016). The impact of justice on collaborative and opportunistic behaviors in supply chain relationships. International Journal of Production Economics, 177, 12–23.
+
+Baofeng Huo, Minhao Gu, Daniel Prajogo. (2016). Flow management and its impacts on operational performance. Production Planning & Control, 27(15), 1233–1248.
+
+Baofeng Huo, Yuxiao Ye, Xiande Zhao, Yongyi Shou. (2016). The impact of human capital on supply chain integration and competitive performance. International Journal of Production Economics, 178, 132–143.
+
+Baofeng Huo, Qiang Wang, Xiande Zhao, Sebastian Schuh. (2016). Threats and benefits of power discrepancies between organisations: A supply chain perspective. International Journal of Production Research, 54(13), 3870–3884.
+
+Baofeng Huo, Dijia Fu, Xiande Zhao, Jingwen Zhu. (2016). Curbing opportunism in logistics outsourcing relationships: The role of relational norms and contract. International Journal of Production Economics, 182, 293–303.
+
+Bill Wang, Paul Childerhouse, Yuanfei Kang, Baofeng Huo, Sanjay Mathrani. (2016). Enablers of supply chain integration. Industrial Management & Data Systems, 116(4), 838–855.
+
+Zhiqiang Wang, Baofeng Huo, Yinan Qi, Xiande Zhao. (2016). A resource-based view on enablers of supplier integration: Evidence from china. Industrial Management & Data Systems, 116(3), 416–444.
+
+2015 年
+
+Zhi Cao, Baofeng Huo, Yuan Li, Xiande Zhao. (2015). Competition and supply chain integration: A taxonomy perspective. Industrial Management & Data Systems, 115(5), 923–950.
+
+Zhi Cao, Baofeng Huo, Yuan Li, Xiande Zhao. (2015). The impact of organizational culture on supply chain integration: A contingency and configuration approach. Supply Chain Management: An International Journal, 20(1), 24–41.
+
+Baofeng Huo, Cheng Zhang, Xiande Zhao. (2015). The effect of IT and relationship commitment on supply chain coordination: A contingency and configuration approach. Information & Management, 52(6), 728–740.
+
+Baofeng Huo, Yuxiao Ye, Xiande Zhao. (2015). The impacts of trust and contracts on opportunism in the 3PL industry: The moderating role of demand uncertainty. International Journal of Production Economics, 170, 160–170.
+
+Baofeng Huo, Zhaojun Han, Haozhe Chen, Xiande Zhao. (2015). The effect of high-involvement human resource management practices on supply chain integration. International Journal of Physical Distribution & Logistics Management, 45(8), 716–746.
+
+Baofeng Huo, Shong-lee Ivan Su, Chen Liu, Mingu Kang, Xiande Zhao. (2015). The impact of dependence and relationship commitment on logistics outsourcing. International Journal of Physical Distribution & Logistics Management, 45(9-10), 887–912.
+
+Chen Liu, Baofeng Huo, Shulin Liu, Xiande Zhao. (2015). Effect of information sharing and process coordination on logistics outsourcing. Industrial Management & Data Systems, 115(1), 41–63.
+
+Zhiqiang Wang, Baofeng Huo, Yu Tian, Zhongsheng Hua. (2015). Effects of external uncertainties and power on opportunism in supply chains: Evidence from china. International Journal of Production Research, 53(20), 6294–6307.
+
+Wei Zhang, Zhongsheng Hua, Yu Xia, Baofeng Huo. (2015). Dynamic multi-technology production-inventory problem with emissions trading. IIE Transactions, 48(2), 110–119.
+
+2014 年
+
+Baofeng Huo, Xiande Zhao, Honggeng Zhou. (2014). The effects of competitive environment on supply chain information sharing and performance: An empirical study in china. Production and Operations Management, 23(4), 552–569.
+
+Baofeng Huo, Zhaojun Han, Daniel Prajogo. (2014). The effect of ISO 9000 implementation on flow management. International Journal of Production Research, 52(21), 6467–6481.
+
+Baofeng Huo, Xiande Zhao, Fujun Lai. (2014). Supply chain quality integration: Antecedents and consequences. IEEE Transactions on Engineering Management, 61(1), 38–51.
+
+Baofeng Huo, Yinan Qi, Zhiqiang Wang, Xiande Zhao. (2014). The impact of supply chain integration on firm performance: The moderating role of competitive strategy. Supply Chain Management: An International Journal, 19(4), 369–384.
+
+Dehui Xu, Baofeng Huo, Linyan Sun. (2014). Relationships between intra-organizational resources, supply chain integration and business performance. Industrial Management & Data Systems, 114(8), 1186–1206.
+
+2013 年
+
+Baofeng Huo, Zhaojun Han, Xiande Zhao, Honggeng Zhou, Craig H. Wood, Xin Zhai. (2013). The impact of institutional pressures on supplier integration and financial performance: Evidence from china. International Journal of Production Economics, 146(1), 82–94.
+
+Min Zhang, Baofeng Huo. (2013). The impact of dependence and trust on supply chain integration. International Journal of Physical Distribution & Logistics Management, 43(7), 544–563.
+
+Li Zhao, Baofeng Huo, Linyan Sun, Xiande Zhao. (2013). The impact of supply chain risk on supply chain integration and company performance: A global investigation. Supply Chain Management: An International Journal, 18(2), 115–131.
+
+2012 年
+
+Baofeng Huo. (2012). The impact of supply chain integration on company performance: An organizational capability perspective. Supply Chain Management: An International Journal, 17(6), 596–610.
+
+Fujun Lai, Yu Tian, Baofeng Huo. (2012). Relational governance and opportunism in logistics outsourcing relationships: Empirical evidence from china. International Journal of Production Research, 50(9), 2501–2514.
+
+Daniel Prajogo, Baofeng Huo, Zhaojun Han. (2012). The effects of different aspects of ISO 9000 implementation on key supply chain management practices and operational performance. Supply Chain Management: An International Journal, 17(3), 306–322.
+
+2011 年
+
+Xiande Zhao, Baofeng Huo, Willem Selen, Jeff Hoi Yan Yeung. (2011). The impact of internal integration and relationship commitment on external integration. Journal of Operations Management, 29(1-2), 17–32.
+
+2010 年
+
+Barbara B. Flynn, Baofeng Huo, Xiande Zhao. (2010). The impact of supply chain integration on performance: A contingency and configuration approach. Journal of Operations Management, 28(1), 58–71.
+
+Qiang Wang, Baofeng Huo, Fujun Lai, Zhaofang Chu. (2010). Understanding performance drivers of third-party logistics providers in mainland china. Industrial Management & Data Systems, 110(9), 1273–1296.
+
+2009 年
+
+Jeff Hoi Yan Yeung, Willem Selen, Min Zhang, Baofeng Huo. (2009). The effects of trust and coercive power on supplier integration. International Journal of Production Economics, 120(1), 66–78.
+
+2008 年
+
+Xiande Zhao, Baofeng Huo, Barbara B. Flynn, Jeff Hoi Yan Yeung. (2008). The impact of power and relationship commitment on the integration between manufacturers and customers in a supply chain. Journal of Operations Management, 26(3), 368–388.
+
+Barbara B. Flynn, Xiande Zhao, Baofeng Huo, Jeff Hoi Yan Yeung. (2008). We've got the power! How customer power affects supply chain relationships. Business Horizons, 51(3), 169–174.
+
+Baofeng Huo, Willem Selen, Jeff Hoi Yan Yeung, Xiande Zhao. (2008). Understanding drivers of performance in the 3PL industry in Hong Kong. International Journal of Operations & Production Management, 28(8), 772–800.
+
+2006 年
+
+Jeff Hoi Yan Yeung, Willem Selen, Chee-Chuong Sum, Baofeng Huo. (2006). Linking financial performance to strategic orientation and operational priorities. International Journal of Physical Distribution & Logistics Management, 36(3), 210–230.
+
+中文期刊（41 条）
+
+2026 年
+
+霍宝锋，缪林（2026）。基于HGNN-MADRL的分布式混合流水车间批处理调度研究。计算机集成制造系统，31（12），4633–4662。
+
+王亚仙，赵洪科，霍宝锋，刘春丽（2026）。第三方认证对亲社会众筹绩效的影响机制研究。管理科学学报，29（7），171–192。
+
+霍宝锋，缪林（2026）。风险规避驱动下出海企业供应链网络布局优化。计算机集成制造系统，1–31。
+
+张晓青，苑希港，陈佳佳，魏强，霍宝锋（2026）。考虑消费者隐私顾虑的消费品以旧换新定价策略研究。中国管理科学，34（6），1–18。
+
+华连连，王宇，李占峰，霍宝锋（2026）。求同还是求异？供应链预付款融资策略选择研究。系统工程，44（2），1–12。
+
+叶雨潇，范美微，刘若蕾，霍宝锋（2026）。产品责任实践对客户韧性的影响：客户投机行为的中介作用及公平不对称性的调节作用。系统工程理论与实践，46（9），1–24。
+
+李秋香，张淑格，霍宝锋，毛照昉，黄毅敏（2026）。供应链信号传递理论研究动态：视角、脉络、争鸣与盲区。中国管理科学，34（5），1–24。
+
+霍宝锋，刘旭，周伟华，王倩雯，杨露（2026）。人工智能与运营管理：回顾、挑战与展望。系统工程理论与实践，1–33。
+
+霍宝锋，卢向华，贺伟，许年行，才凤艳，谢恩，何贤杰，周伟华，任之光，杨露（2026）。人工智能与管理：过去、现在与未来。系统工程理论与实践，1–34。
+
+缪林，王春深，杨思超，霍宝锋（2026）。基于异构图神经网络多智能体强化学习的分布式混合流水车间批处理调度。中国机械工程，1–12。
+
+缪林，杨思超，王春深，霍宝锋（2026）。基于图注意力网络深度强化学习的混合流水车间批处理调度。计算机集成制造系统，32（8），2810–2829。
+
+2025 年
+
+顾旻灏，苏宇博，霍宝锋，郭梦秋，朱锦云（2025）。基于数字技术的医疗管理文献回顾与展望。工程管理科技前沿，44（01），1–9。
+
+王慧，霍宝锋（2025）。供应链安全：研究综述与展望。控制与决策，40（02），353–366。
+
+刘伟华，李哲，龙尚松，余玉刚，霍宝锋，梁艳杰（2025）。平台供应链管理：新挑战与新机遇。中国管理科学，33（01），165–181。
+
+刘学元，李沁如，朱映恺，霍宝锋（2025）。绿色供应链管理、信息共享与创新绩效——长期导向的调节作用。珞珈管理评论，第01期，23–42。
+
+2024 年
+
+林强，尚云鹏，霍宝锋，等（2024）。考虑目标价格补贴与期货市场的棉农生产决策及利润研究——以新疆地区为例。系统工程理论与实践，1–25。
+
+王玉燕，丁露萍，霍宝锋（2024）。直播电商供应链中制造商的直播引入策略研究。系统科学与数学，1–25。
+
+林强，赵震铮，霍宝锋，等（2024）。考虑碳交易政策的零售商合作减排策略：融资减排或技术减排。系统工程理论与实践，44（03），986–1005。
+
+2023 年
+
+霍宝锋，李丹，顾旻灏（2023）。NRBV视角下企业可持续绩效实现机制研究——基于fsQCA方法。工程管理科技前沿，42（04），27–34。
+
+2022 年
+
+王可迪，涂维加，霍宝锋（2022）。供应链领导力：文献综述与研究展望。外国经济与管理，44（6），110–134。
+
+2021 年
+
+余玉刚，郑圣明，霍宝锋，等（2021）。平台供应链的管理理论与方法前沿课题。管理科学，34（06），60–66。
+
+2020 年
+
+陈祥锋，霍宝锋，王颖颖（2020）。可持续供应链金融：模式创新与应用———以农业供应链为例。供应链管理，1（09），36–43。
+
+顾旻灏，霍宝锋（2020）。供应链弹性研究综述：理论和影响机制。供应链管理，1（3），46–56。
+
+顾旻灏，霍宝锋（2020）。供应链弹性研究综述：概念、维度与研究方法。供应链管理，1（13），58–69。
+
+2017 年
+
+霍宝锋，王倩雯，赵先德（2017）。供应链复杂性对组织学习和运营竞争力的影响。系统工程理论与实践，37（3），631–641。
+
+2016 年
+
+霍宝锋，曹智，李丝雨，赵先德（2016）。供应链内部整合与外部整合的匹配研究。系统工程理论与实践，36（2），363–373。
+
+2015 年
+
+薛晓芳，霍宝锋，孙林岩（2015）。企业联盟中IT整合能力对IT关系能力的影响。科研管理，36（10），104–112。
+
+霍宝锋，李丝雨（2015）。供应链整合与绩效：文献综述。北京联合大学学报（自然科学版），29（3），81–92。
+
+霍宝锋（2015）。质量管理须整合供应链。北大商业评论，第129期，84–91。
+
+霍宝锋（2015）。供应链整合：制度的力量。北大商业评论，第133期，98–105。
+
+2014 年
+
+刘晨，罗力，霍宝锋，等（2014）。3PL整合：关系因素与运营结果。管理科学，27（6），1–11。
+
+霍宝锋（2014）。整合供应链：识别风险, 软硬兼施。北大商业评论，第117期，96–103。
+
+霍宝锋（2014）。战略驱动下的供应链整合。北大商业评论，第120期，104–112。
+
+霍宝锋（2014）。供应链整合须用好两种资源。北大商业评论，第124期，114–121。
+
+2013 年
+
+简兆权，韩昭君，霍宝锋（2013）。供应链视角下网络镶嵌对创新绩效的影响研究。科研管理，34（10），27–34。
+
+薛晓芳，霍宝锋，许雯（2013）。IT能力对联盟绩效的影响研究。科研管理，34（S1），326–333。
+
+霍宝锋，韩昭君，赵先德（2013）。权力与关系承诺对供应商整合的影响。管理科学学报，16（4），33–50。
+
+霍宝锋（2013）。“变‘单赢’为‘多赢’”，基于信任、承诺与权力的供应链关系管理。北大商业评论，第103期，114–121。
+
+霍宝锋（2013）。供应链整合：有的放矢。北大商业评论，第113期，106–113。
+
+2012 年
+
+曹智，霍宝锋，赵先德（2012）。供应链整合模式与绩效：全球视角。科学学与科学技术管理，33（7），44–52。
+
+2011 年
+
+曹智，沈灏，霍宝锋（2011）。基于三元视角的供应链关系管理研究前沿探析与未来展望。外国经济与管理，33（8），8–16。
+
+教改论文（12 条）
+
+2024 年
+
+霍宝锋，宋雪雁，高萁，曹林颖，刘晨，张逸婷（2024）。理工类双一流院校新文科的社会服务特征研究。天津大学学报（社会科学版），第03期，218–228。
+
+王红锌，吴文清，霍宝锋（2024）。“教育科技人才一体化”目标下的高校跨界整合发展战略研究。理论与现代化，第06期，51–67。
+
+霍宝锋，于雅婷，孟凡双，杨天瑞，叶雨潇，姚佩佩（2024）。“双一流”高校学科交叉创新：经管与理工交叉。天津大学学报（社会科学版），26（04），289–300。
+
+刘伟华，刘婷婷，霍宝锋（2024）。管工交叉专业改革——基于三链融合的理论视角。天津大学学报（社会科学版），26（02），97–108。
+
+2023 年
+
+霍宝锋，刘忻羽，顾旻灏（2023）。基于新工科与新文科融合的产学研平台建设——以天津大学储能平台为例。天津大学学报（社会科学版），25（06），481–489。
+
+霍宝锋，刘钰（2023）。新商科：理论与实践。天津大学学报（社会科学版），25（01），7–14。
+
+霍宝锋，张逸婷，姚佩佩（2023）。基于扎根理论的新商科人才培养。中国大学教学，第4期，4–10。
+
+2022 年
+
+霍宝锋，吴文清（2022）。基于资源整合的大学发展战略。天津大学学报（社会科学版），24（04），289–292。
+
+霍宝锋，叶雨潇，李多（2022）。全链条整合人才培养模式：以“双一流”高校本科人才培养为例。天津大学学报（社会科学版），24（4），305–312。
+
+霍宝锋，刘伟华（2022）。物流专业教育：智慧物流新模式。中国大学教学，第4期，25–31。
+
+霍宝锋，顾旻灏（2022）。探寻危机应对策略 突破产品伤害“围墙”——评《产品伤害危机应对策略对消费者行为的影响机理》。山西财经大学学报，44（01），133。
+
+2021 年
+
+霍宝锋，叶雨潇，何欢，等（2021）。人文社会科学研究与发展：以天津大学为例。天津大学学报（社会科学版），23（02），97–112。
+
+会议论文（156 条）
+
+2026 年
+
+Hui Wang, Min Tian, Xianya Wang, Baofeng Huo. (2026). Between Cooperation and Competition: ESG Coopetition and Green Innovation in Supplier–Buyer Relationships. INFORMS 2026, San Francisco, USA, 1–4 November 2026.
+
+Sichao Yang, Yuxiao Ye, Hugo Lam, Baofeng Huo. (2026). Energy Price Uncertainty and the Market Value of Manufacturing-Energy Collaborations. The 20th International Conference on Operations and Supply Chain Management ICOSCM 2026, Belfast, UK, 26–29 July 2026.
+
+Hui Wang, Min Tian, Xianya Wang, Baofeng Huo. (2026). Between Cooperation and Competition: ESG Coopetition and Green Innovation in Supplier–Buyer Relationships. POMS in China 2026, Xi'an, China, 17–20 July 2026.
+
+Sichao Yang, Yuxiao Ye, Hugo Lam, Baofeng Huo. (2026). Energy Price Uncertainty and the Market Value of Manufacturing-Energy Collaborations. POMS in China 2026, Xi'an, China, 17–20 July 2026.
+
+Guomeng Zheng, Yanming Zhang, Baofeng Huo. (2026). The impact of CEO prosocial behavior on workplace safety: a moral licensing perspective. POMS in China 2026, Xi'an, China, 17–20 July 2026.
+
+Linying Cao, Yuxiao Ye, Shenyang Jiang, Baofeng Huo. (2026). The Impact of Mergers and Acquisitions on Hospital-Vendor Relationships. POMS in China 2026, Xi'an, China, 17–20 July 2026.
+
+Xu Liu, Baofeng Huo, Huazhong Zhao. (2026). Rating Inflation and Informative Reviews. POMS in China 2026, Xi'an, China, 17–20 July 2026.
+
+Hui Wang, Min Tian, Xianya Wang, Baofeng Huo. (2026). Between Cooperation and Competition: ESG Coopetition and Green Innovation in Supplier–Buyer Relationships. EurOMA 2026, Vienna, Austria, 27 June–2 July 2026.
+
+Xu Liu, Baofeng Huo, Huazhong Zhao. (2026). Rating Inflation and Informative Reviews. 36th Annual POMS Conference, Reno, NV, USA, 7–11 May 2026.
+
+Guomeng Zheng, Yanming Zhang, Baofeng Huo. (2026). From Dependence to Opportunism: How Platform Exploitation Shapes Merchant Behavior in E-commerce Platforms. 36th Annual POMS Conference, Reno, Nevada, USA, 7–11 May 2026.
+
+Yaxian Wang, Minhao Gu, Baofeng Huo, Hui Wang, Hongke Zhao. (2026). From risk allocation to sustainable funding: How institutions drive risk-sharing mechanisms in international prosocial crowdfunding? 36th Annual POMS Conference, Reno, Nevada, USA, 7–11 May 2026.
+
+Qianqian Liu, Baofeng Huo. (2026). When the Majority Loses: Gender Disparity on a Female-Dominated Crowdfunding Platform. 36th Annual POMS Conference, Reno, Nevada, USA, 7–11 May 2026.
+
+Kedi Wang, Andy C. L. Yeung, Baofeng Huo. (2026). Impact of remote work arrangements on firm's innovation performance: a knowledge search view. IJOPM Hong Kong Workshop 2026, Hong Kong, 5–6 January 2026.
+
+Sichao Yang, Yuxiao Ye, Baofeng Huo, Hugo Lam. (2026). Energy Price Uncertainty and the Market Value of Manufacturing-Energy Collaborations. IJOPM Hong Kong Workshop 2026, Hong Kong, 5–6 January 2026.
+
+Can Gong, Minhao Gu, Baofeng Huo. (2026). When and How AI Drives Shareholder Value: A Contextual Analysis of International Firm Announcements. IJOPM Hong Kong Workshop 2026, Hong Kong, 5–6 January 2026.
+
+2025 年
+
+Yanming Zhang, Xiaoqi Lyu, Baofeng Huo. (2025). Care for this but neglect that:the impact of customer cross-border M&A on supplier ESG performance. The 19th International Conference on Operations and Supply Chain Management, Zhengzhou, China, 16–17 July 2025.
+
+Xingze Zhao, Shenyang Jiang, Yuxiao Ye, Baofeng Huo. (2025). From Upstream to Downstream: Unravelling Green Spillover Effects along the Supply Chain. The 19th International Conference on Operations and Supply Chain Management, Zhengzhou, China, 16–17 July 2025.
+
+Xiaoqi Lyu, Baofeng Huo, Min Tian. (2025). The effect of blockchain implementation on supply chain conflicts. INFORMS International Meeting 2025, Singapore, 20–23 July 2025.
+
+Xingze Zhao, Shenyang Jiang, Yuxiao Ye, Baofeng Huo. (2025). From Upstream to Downstream: Unravelling Green Spillover Effects along the Supply Chain. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Yuhan Su, Yiying Zhang, Xiande Zhao, Baofeng Huo. (2025). Empowering Brand Innovation through Platform-based Consumer-to-Manufacturer Model: Empirical Evidence from JD.com. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Ye, Y., Wang, H., Li, X., Huo, B. (2025). Riding the Waves of Change: Impact of Buyer M&As on Supplier Relocation. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Minhao Gu, Peizhi Zhang, Rui Chang, Baofeng Huo. (2025). The impact of blockchain implementation on received and provided trade credit. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Shuang Xia, Di Fan, Baofeng Huo. (2025). Voices on the Street, Change in the Workforce: How Women's Rights Protests Shape Corporate Gender Diversity and Social Performance. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Yaxian Wang, Hongke Zhao, Baofeng Huo. (2025). The influence of national development level on the prosocial crowdfunding performance: The moderating role of local quality and altruistic signals. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Chunshen Wang, Qianqian Liu, Baofeng Huo. (2025). Tailoring Fake Reviews: How Restaurants Adjust Injection Behavior to Multidimensional Feedback. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Xiyuan Li, Shenyang Jiang, Andy Yeung, Baofeng Huo. (2025). The Impact of Electric Vehicle Penetration on Recalls of Fuel Vehicles. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Minhao Gu, Mouwang Han, Yanming Zhang, Baofeng Huo. (2025). The impact of the U.S.-China trade war on Chinese firms' trade credit. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Kun Chen, Shenyang Jiang, Baofeng Huo, Xingze Zhao. (2025). Mitigating the Reputational Risk Spillover Effect from Upstream to Downstream: The Role of Female Directors. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Yuxiao Ye, Quanlin Xiao, Baofeng Huo. (2025). The Impact of Global Supply Chain Networks on Firm cross-border M&A. 2025 POMS International Conference in China, Hainan, China, 11–14 July 2025.
+
+Kun Chen, Shenyang Jiang, Baofeng Huo, Xingze Zhao. (2025). Mitigating the Reputational Risk Spillover Effect from Upstream to Downstream: The Role of Female Directors. The 19th International Conference on Operations and Supply Chain Management, Zhengzhou, China, 16–17 July 2025.
+
+Xiyuan Li, Shenyang Jiang, Andy Yeung, Baofeng Huo. (2025). The Impact of EV Integration on ICE Vehicle Recalls: Line-Level Evidence from China’s Automotive Industry. The 19th International Conference on Operations and Supply Chain Management, Zhengzhou, China, 16–17 July 2025.
+
+Linying Cao, Yuxiao Ye, Shenyang Jiang, Baofeng Huo. (2025). The Impact of Mergers and Acquisitions on Hospital-Vendor Relationships. The 19th International Conference on Operations and Supply Chain Management, Zhengzhou, China, 16–17 July 2025.
+
+Linying Cao, Yuxiao Ye, Shenyang Jiang, Baofeng Huo. (2025). The Impact of Mergers and Acquisitions on Hospital-Vendor Relationships. 2025 POMS International Conference, Atlanta, USA, 7–12 May 2025.
+
+Ye, Y., Wang, H., Li, X., Huo, B. (2025). Riding the Waves of Change: Impact of Buyer M&As on Supplier Relocation. The 19th International Conference on Operations and Supply Chain Management, Zhengzhou, China, 16–17 July 2025.
+
+2024 年
+
+Liu, R., Ye, Y., Fan, D., Huo, B. (2024). Follow the Smoke, But at What Costs? Environmental Regulation, Global Sourcing Adjustment, and Firm Performance. 2024 POMS International Conference in China, Hefei, China, 28 June–1 July 2024.
+
+Liu, R., Ye, Y., Fan, D., Huo, B. (2024). Follow the Smoke, But at What Costs? Environmental Regulation, Global Sourcing, and Firm Performance. POMS 34th Annual Conference, Minneapolis, USA, 25–29 April 2024.
+
+He, H., Zhan, Y., Huo, B. (2024). The Impact of National Drug Centralized Procurement Policy on Firm Performance: Evidence from China. POMS 34th Annual Conference, Minneapolis, USA, 25–29 April 2024.
+
+Li, X., Jiang, S., Huo, B. (2024). The Spillover Effect of Auto Recalls: The Hidden Discrimination in Auto Recalls. POMS 34th Annual Conference, Minneapolis, USA, 25–29 April 2024.
+
+Wang, K., Jiang, S., Huo, B., Yeung, A. C. L. (2024). The Roles of GPOs on Hospitals' Operational Costs. POMS 34th Annual Conference, Minneapolis, USA, 25–29 April 2024.
+
+Zhao, X., Jiang, S., Ye, Y., Huo, B. (2024). From Upstream to Downstream: Unravelling Green Spillover Effects Across the Supply Chain. The 31st Annual EurOMA Conference, Barcelona, Spain, 29 June–3 July 2024.
+
+Wang, K., Huo, B. (2024). Impacts of Remote Work Arrangements on Firms' Information Security: A Socio-Technical System View. POMS International Conference in China, Hefei, China, 28 June–1 July 2024.
+
+Xu, N., Zhang, Y., Huo, B. (2024). The Impact of Buyer Extra-Role Behavior on Supplier Unethical Behavior: The Mediating Role of Supplier Identification and the Moderating Role of Regulatory Uncertainty. POMS International Conference in China, Hefei, China, 28 June–1 July 2024.
+
+He, H., Huo, B., Zhan, Y. (2024). A Policy Paradox: The Impact of China's National Drug Centralized Procurement on Firm Performance. POMS International Conference in China, Hefei, China, 28 June–1 July 2024.
+
+Wang, C., Huo, B., Yang, S. (2024). Artificial Intelligence Empowering the Energy Supply Chain: A Review Based on Econometric Analysis. POMS International Conference in China, Hefei, China, 28 June–1 July 2024.
+
+Wang, J., Huo, B., Li, S. (2024). Strengthening Relationships or Enriching Knowledge? The Influencing Mechanisms of Supply Chain Social Media Usage on Product Innovation. 2024 POMS International Conference in China, Hefei, China, 28 June–1 July 2024.
+
+Lei, R., Li, S., Huo, B. (2024). Forging Ahead or Slacking Off? The Impact of Environmental Management Disclosure Asymmetry on Environmental Investment and Environmental Governance Performance. 2024 POMS International Conference in China, Hefei, China, 28 June–1 July 2024.
+
+Xia, S., Jiang, S., Ye, Y., Huo, B. (2024). Should Firms Settle Litigation Privately or Take Them to Court? The 18th International Conference on Operations and Supply Chain Management, Shanghai, China, 19–20 July 2024.
+
+Wang, K., Yeung, A. C. L., Huo, B. (2024). Impact of Remote Work Arrangements on Firms' Innovation Performance: A Knowledge Search View. The 18th International Conference on Operations and Supply Chain Management, Shanghai, China, 19–20 July 2024.
+
+Zhang, Z., Zhao, H., Huo, B., He, M. (2024). The Optimal Free Trial Strategy of Electronic Products: The Impact of Network Effect and Ocean Wave Effect. The 18th International Conference on Operations and Supply Chain Management, Shanghai, China, 19–20 July 2024.
+
+Lyu, X., Huo, B., Tian, M. (2024). The Effect of Blockchain Implementation on Supply Chain Conflict. The 18th International Conference on Operations and Supply Chain Management, Shanghai, China, 19–20 July 2024.
+
+Chen, K., Huo, B. (2024). Voluntary Supply Chain Disclosure During Natural Disasters: A Catalyst for Stock Price Stability. The 18th International Conference on Operations and Supply Chain Management, Shanghai, China, 19–20 July 2024.
+
+Li, Q., Liu, X., Xin, W., Zhu, Y., Huo, B. (2024). Green Supply Chain Management and Firm Performance: The Moderating Role of Long-term Orientation and Digital Capability. The 18th International Conference on Operations and Supply Chain Management, Shanghai, China, 19–20 July 2024.
+
+Lyu, X., Huo, B., Tian, M. (2024). The Effect of Blockchain Implementation on Supply Chain Opportunism. 2024 INFORMS Annual Meeting, Seattle, USA, 20–23 October 2024.
+
+Yang, S., Huo, B., Lin, M. (2024). Supply Chain Instant Retail Introduction Strategy Considering Consumer Time Value. 2024 INFORMS Annual Meeting, Seattle, USA, 20–23 October 2024.
+
+Liu, Q., Huo, B. (2024). Leave My Case to Harry: The Double Response to Examiner Rejection. 2024 INFORMS Annual Meeting, Seattle, USA, 20–23 October 2024.
+
+Wang, C., Huo, B., Miao, L. (2024). Exploring the Impact of Data Sharing and Direct Sales Channels on Corporate Decision-Making: A Perspective on Data Value. 2024 INFORMS Annual Meeting, Seattle, USA, 20–23 October 2024.
+
+2023 年
+
+Yang, L., Zhang, Y., Huo, B. (2023). The impact of supply chain digitalization on innovation performance: A moderated mediation model. The 17th International Conference on Operations and Supply Chain Management, Wuhan, China, 16–17 July 2023.
+
+Wang, K., Yeung, A., Jiang, S., Huo, B. (2023). Remote work or return to office: The long-term impact of remote work arrangement on operational efficiency. The 17th International Conference on Operations and Supply Chain Management, Wuhan, China, 16–17 July 2023.
+
+Wang, K., Yeung, A., Jiang, S., Huo, B. (2023). Remote work or return to office: The long-term impact of remote work arrangement on operational efficiency. POMS China, Hangzhou, China, 1–2 July 2023.
+
+Wang, K., Huo, B. (2023). Impact of Remote Work on Firms' Data Breach Risks. INFORMS, Phoenix, USA, 15–18 October 2023.
+
+Xu, N., Huo, B., Tian, M. (2023). The bright side of power use incongruence: facilitating supplier trust and mitigating buyer opportunism. The 17th International Conference on Operations and Supply Chain Management, Wuhan, China, July 2023.
+
+Zhang, Z., Zhao, Z., Huo, B., Tian, M. (2023). Free trial or no free trial: optimal operation of electronic physical product with positive and negative network effects. The 17th International Conference on Operations and Supply Chain Management, Wuhan, China, July 2023.
+
+Xia, S., Ye, Y., Jiang, S., Huo, B. (2023). Reversing Workplace Gender Discrimination? The Long-term Impact of Remote Work. The 17th International Conference on Operations and Supply Chain Management, Wuhan, China, July 2023.
+
+Xia, S., Ye, Y., Jiang, S., Huo, B. (2023). Reversing Workplace Gender Discrimination? The Long-term Impact of Remote Work. INFORMS, Phoenix, USA, 15–18 October 2023.
+
+Han, Y., Ye, Y., Huo, B. (2023). Informal legacy and operational security: Evidence from emerging markets. The 17th International Conference on Operations and Supply Chain Management, Wuhan, China, July 2023.
+
+Liu, X., Wang, Q., Huo, B. (2023). A reductionistic or holistic approach? Exploring the impacts of fit patterns of supplier and customer integration on company and supply chain performance. POMS China, Hangzhou, China, 1–2 July 2023.
+
+Zhang, Z., Zhao, H., Huo, B., He, M. (2023). Free trial or no free trial: optimal operation of electronic physical product with positive and negative network effects. POMS China, Hangzhou, China, 1–2 July 2023.
+
+Lyu, X., Tian, M., Huo, B. (2023). Carbon neutrality and analyst forecasts. POMS China, Hangzhou, China, 1–2 July 2023.
+
+2022 年
+
+Liu, X., Gu, M., Huo, B., Zhang, Y. (2022). The effects of IT integration-process coupling fit on supplier resilience: A moderated mediation effect. The 6th World Conference on POM, Online, 23–25 August 2022.
+
+Guo, M., Huo, B., Li, S. (2022). The impact of trust on customer information sharing and product innovation. POMS 32nd Annual Conference, Online, 21–25 April 2022.
+
+Li, D., Gu, M., Huo, B. (2022). Bridging or buffering in response to COVID-19? Empirical evidence from firms with heterogeneous redundant resources. POMS 32nd Annual Conference, Online, 21–25 April 2022.
+
+Zhao, X., Jiang, S., Huo, B. (2022). The Knowledge Spillovers from Green Suppliers: An Empirical Investigation. POMS 32nd Annual Conference, Online, 21–25 April 2022.
+
+Ye, Y., Han, Y., Huo, B. (2022). The impact of foreign ownership on operational risk:Evidence from emerging markets. POMS 32nd Annual Conference, Online, 21–25 April 2022.
+
+Ye, Y., Li, X., Huo, B. (2022). The impact of bank loans and supply chain financing on firm innovation: The moderating role of informal competition. POMS 32nd Annual Conference, Online, 21–25 April 2022.
+
+2021 年
+
+Guo, M., Tian, M., Huo, B. (2021). Being stingy or generous? A moderated mediation model of coercive power use and supplier visibility. ICOSCM, Online, July 2021.
+
+2019 年
+
+Ye, Y., Huo, B., Yeung, A., Fan, D. (2019). The Impact of ISO 14001 Certification on Operational Risk: The Moderating Roles of Government Monitor and Slack Resources. The 13th International Conference on Operations and Supply Chain Management, Shenzhen, China, 19–22 July 2019.
+
+Ye, Y., Huo, B., Yeung, A., Fan, D. (2019). Saving the environment, saving lives: The impact of ISO 14001 adoption on operational risks. The twelfth international annual conference of CSAMSE, Chengdu, China, 13–15 July 2019.
+
+Wang, Q., Huo, B. (2019). The ambidextrous roles of supplier and customer integration in company and supply chain performance: A resource orchestration perspective. Shenzhen, China, July 2019.
+
+Yang, L., Huo, B., Gu, M. (2019). Adapt or die: information sharing, supply chain adaptability and firm performance. The 13th International Conference on Operations and Supply Chain Management, Shenzhen, China, July 2019.
+
+Li, D., Huo, B., Gu, M. (2019). Improve Supply Chain Resilience Through Integration: From Capability Perspective. The 13th International Conference on Operations and Supply Chain Management (ICOSCM), Shenzhen, China, July 2019.
+
+Liu, C., Huo, B. (2019). The double-edged effects of supply chain conflict on innovation participation and performance. The 1st POMS Annual Conference in Mainland China, Tianjin, China, June 2019.
+
+Gu, M., Tian, M., Huo, B. (2019). The impact of social capital on supply chain resilience and performance. The 1st POMS Annual Conference in Mainland China, Tianjin, China, June 2019.
+
+Ye, Y., Huo, B., Yeung, A. (2019). Growth or stability: The impact of ISO 14001 adoption on firm financial risk and market growth. POMS International Conference, Tianjin, China, 22–23 June 2019.
+
+Li, S., Huo, B. (2019). The effect of information system connectivity and relationship commitment on structured and non-structured information sharing and supply chain performance: An extended resource-based view. The 1st POMS Annual Conference in Mainland China, Tianjin, China, June 2019.
+
+Tian, M., Huo, B., Tian, Y. (2019). The effect of the dependence structure on the response to power asymmetry in buyer-supplier relationships. The 1st POMS Annual Conference in Mainland China, Tianjin, China, June 2019.
+
+Yue, X., Wang, Q., Huo, B. (2019). The impact of corporate sustainable orientation on triple-bottom line performance. The 1st POMS Annual Conference in Mainland China, Tianjin, China, June 2019.
+
+Yang, L., Huo, B. (2019). What has happened in doctoral dissertation on supply chain management: a review of Chinese contributions in the past twenty years. The 1st POMS Annual Conference in Mainland China, Tianjin, China, June 2019.
+
+Zhang, Y., Gu, M., Huo, B. (2019). The impact of IT utilization and employee multiskilling on supply chain agility and supply chain performance. POMS International Conference in China, Tianjin, China, June 2019.
+
+Huo, B., Wang, K., Zhang, Y. (2019). Briding leadership styles and supply chain green strategy management: An upper chenlons theory. POMS China, Tianjin.
+
+Zheng, Z., Gu, M., Huo, B. (2019). Understanding the role of supply chain involvement in innovation performance improvement: a knowledge-based view. POMS International Conference in China, Tianjin, China, June 2019.
+
+Ye, Y., Huo, B., Yeung, A. (2019). Growth or stability: The impact of ISO 14001 adoption on firm financial risk and market growth. 第二届中国可持续运营与管理学术会议, Xi'an, China, 17–20 May 2019.
+
+2018 年
+
+Gu, M., Huo, B. (2018). The impact of IT on supply chain resilience. The Twelfth International Conference on Operations and Supply Chain Management, Qingdao, China, July 2018.
+
+Han, Z., Huo, B. (2018). The impact of green supply chain integration on the triple bottom line. 2018 Annual Meeting of the Decision Sciences Institute, Chicago, November 2018.
+
+Ye, Y., Huo, B. (2018). Aligning stakeholder pressures with economic orientations in firms’ green processes. The 12th International Conference on Operations and Supply Chain Management, Qingdao, China, 12–15 July 2018.
+
+Li, S., Huo, B. (2018). The influence of normative and instrumental relationship commitment on firm service performance through information sharing system and content: A social exchange perspective. POMS, Hong Kong.
+
+Tian, M., Huo, B., Tian, Y. (2018). The effect of dependence asymmetry and power asymmetry on specific assets asymmetry. The 12th International Conference on Operations and Supply Chain Management, Qingdao, China, 12–15 July 2018.
+
+Jiang, S., Huo, B., Gu, M. (2018). The impact of IT use on green supply chain management and performance. The 12th ICOSCM Conference, Qingdao, China, July 2018.
+
+Zhang, Y., Zhao, X., Huo, B. (2018). The impacts of intraorganizational structural elements on supply chain integration. The 12th ICOSCM.
+
+2017 年
+
+Gu, M., Huo, B. (2017). The impact of supply chain resilience on company performance: a dynamic capability perspective. Academy of Management Proceedings.
+
+Gu, M., Huo, B. (2017). Supply chain resilience and its impact on operational and financial performance: a dynamic capability perspective. The 77th Annual Meeting of the Academy of Management, Atlanta, USA, August 2017.
+
+Tian, M., Huo, B., Tian, Y. (2017). The dilemma of inter-organizational relationships: A dyadic perspective on dependence, power and opportunism. The 11th ICOSCM Conference, Kaifeng, China, July 2017.
+
+Fu, D., Huo, B. (2017). Enhancing service management through supply chain integration. The 11th ICOSCM Conference, Kaifeng, China, July 2017.
+
+Gu, M., Huo, B. (2017). The impact of social capital on supply chain resilience and performance. The 28th POMS Annual Conference, Seattle, USA, May 2017.
+
+Ye, Y., Yeung, A. C. L., Huo, B. (2017). Environmental Management Research in China and Future Agenda: A literature review. The 2017 POMS Annual Conference, Seattle, USA.
+
+Li, S., Huo, B. (2017). The impact of cross-functional coordination on customer and supplier coordination and firm performance. The 28th POMS Annual Conference, Seattle, USA, May 2017.
+
+2016 年
+
+Wang, Q., Huo, B., Zhao, X. (2016). Substitutes or Complements? The Impact of Contractual and Relational Governance on Logistics Integration and Operational Performance. Decision Sciences Institute (DSI) 47th Annual Meeting, Austin, November 2016.
+
+Gu, M., Huo, B. (2016). Supply Chain Resilience and Performance: An Empirical Study in China. The Tenth International Conference on Operations and Supply Chain Management, Chongqing, China, July 2016.
+
+Wang, Q., Huo, B. (2016). The Effect of Intellectual Capital on Supply Chain Integration and Competitive Performance: A Global Investigation. The 10th International Conference on Operations and Supply Chain Management, Chongqing, China, July 2016.
+
+Han, Z., Huo, B., Handfield, R., Tian, Y. (2016). The Impact of Supplier Power on Communication and Opportunism: comparing TCE and SET. International Association for Chinese Management Research, Hangzhou, China, June 2016.
+
+Huo, B., Fu, D., Zhao, X., Zhu, J. (2016). Curbing opportunism in logistics outsourcing relationships: The role of relational norms and contracts. The 7th Biennial International Association of Chinese Management Research Conference, Hangzhou, China, June 2016.
+
+Han, Z., Huo, B., Zhao, X. (2016). Supply Chain Information Sharing: Who does it Benefit More? Production and Operations Management Society, Orlando, USA, May 2016.
+
+Han, Z., Huo, B., Tian, Y. (2016). The Impact of Justice on Power and Opportunism in Buyer-Supplier Relationships. Production and Operations Management Society, Orlando, USA, May 2016.
+
+2015 年
+
+Liu, C., Huo, B. (2015). A Taxonomy of Combined Capabilities of JIT and SCI in Supply Chain Management. The Ninth International Conference on Operations and Supply Chain Management, Ningbo, China, July 2015.
+
+Han, Z., Huo, B., Tian, Y. (2015). Curbing Opportunism under Legal Unprotectability in China: The Role of Power and Guanxi. The Ninth International Conference on Operations and Supply Chain Management, Ningbo, China, July 2015.
+
+Wang, Q., Huo, B., Zhao, X. (2015). Barrier to logistics integration: Empirical evidence from China. The 9th International Conference on Operations and Supply Chain Management, Ningbo, China, July 2015.
+
+Liu, C., Zhao, X., Huo, B. (2015). The relationship between JIT, SCI and performance: An integrated perspective. The 45th Annual Meeting of the Decision Sciences Institute, Seattle, USA, November 2015.
+
+刘晨，霍宝锋（2015）。依赖、信任对第三方物流整合的影响。第十三届全国青年管理科学与系统科学学术会议，西安，中国，2015年10月。
+
+Ye, Y., Huo, B., Zhao, X. (2015). The impact of trust and contracts on opportunism in 3PL industry: The moderating role of demand uncertainty. The 7th Global Supply Chain Management Conference, Hangzhou, China, March 2015.
+
+Ye, Y., Huo, B. (2015). The impact of supply chain social capital on supply chain performance. The 9th International Conference on Operations and Supply Chain Management, Ningbo, China, July 2015.
+
+2014 年
+
+Wang, Z., Huo, B., Tian, Y. (2014). Effects of External Uncertainties and Power on Opportunism in Supply Chains: Evidence from China. The 45th Annual Meeting of the Decision Sciences Institute, Tampa, FL, USA, November 2014.
+
+2013 年
+
+Huo, B., Cao, Z. (2013). A Combined Typology-Taxonomy Approach to Supply Chain Integration. The 44th Annual Meeting of the Decision Sciences Institute, Baltimore, Maryland, USA, November 2013.
+
+2012 年
+
+Huo, B., Qi, Y., Wang, Z., Zhao, X. (2012). The Impacts of Supply Chain Integration on Firm Performance: The Moderating Role of Competitive Strategy. The Sixth International Conference on Operations and Supply Chain Management & The Ninth International Conference on Supply Chain Management and Information Systems, Xi'an, China, July 2012.
+
+Zhu, J., Huo, B., Zhao, X. (2012). The Impact of Contract and Relational Norms on Opportunism in Logistics Outsourcing Relationships: Empirical Evidence from China. The Sixth International Conference on Operations and Supply Chain Management & The Ninth International Conference on Supply Chain Management and Information Systems, Xi'an, China, July 2012.
+
+Liu, C., Huo, B., Zhao, X. (2012). Organizational Environment and their Impact on JIT, Supply Chain Integration and Performance. The Sixth International Conference on Operations and Supply Chain Management & The Ninth International Conference on Supply Chain Management and Information Systems, Xi'an, China, July 2012.
+
+Cao, Z., Huo, B., Zhao, X., Li, Y. (2012). The Cultural antecedents of Supply Chain Integration: A Contingency and Configuration Approach. The Sixth International Conference on Operations and Supply Chain Management & The Ninth International Conference on Supply Chain Management and Information Systems, Xi'an, China, July 2012.
+
+Han, Z., Huo, B., Tian, Y. (2012). The Impact of Supplier Power on Communication and Opportunism: Evidence from China. The Sixth International Conference on Operations and Supply Chain Management & The Ninth International Conference on Supply Chain Management and Information Systems, Xi'an, China, July 2012.
+
+2011 年
+
+Prajogo, D., Huo, B., Han, Z. (2011). The Impact of ISO 9000 Implementation on Supply Chain Activities and Operational Performance. The Fifth International Conference on Operations and Supply Chain Management, Beijing, China, July 2011.
+
+Huo, B., Zhang, C., Zhao, X. (2011). IT- and Relationship- Enabled Supply Chain Coordination: A Synergy Perspective with Contingency and Configuration Approaches. The 41st Annual Meeting of the Decision Sciences Institute, Boston, USA, November 2011.
+
+Huo, B., Cao, Z., Li, Y., Zhao, X. (2011). Optimization of Supply Chain Integration: An Empirical Study. The 41st Annual Meeting of the Decision Sciences Institute, Boston, USA, November 2011.
+
+Wang, Z., Huo, B., Zhao, X. (2011). The Impacts of Human Resource Practices on Explorative and Exploitative Learning: An International Investigation. The Fifth International Conference on Operations and Supply Chain Management, Beijing, China, July 2011.
+
+Huo, B., Wang, Z., Qi, Y., Yeung, J., Zhang, M. (2011). The Impacts of Competitive Strategy on Supply Chain Integration and Performance. The Fifth International Conference on Operations and Supply Chain Management, Beijing, China, July 2011.
+
+Huo, B., Cao, Z., Li, Y., Zhao, X. (2011). Logistics outsourcing patterns and its impact on service quality and satisfaction in Greater China. The 13th International Conference on Enterprise Information Systems & The 1st International Conference on Logistics Informatics and Service Science, Beijing, China, June 2011.
+
+Cao, Z., Huo, B., Yeung, J. (2011). An exploratory study on logistics outsourcing in Great China. The 13th International Conference on Enterprise Information Systems & The 1st International Conference on Logistics Informatics and Service Science, Beijing, China, June 2011.
+
+Liu, C., Huo, B., Yeung, J., Zhao, X. (2011). 3PL user-provider relationships in Great China: An exploratory sturdy. The 13th International Conference on Enterprise Information Systems & The 1st International Conference on Logistics Informatics and Service Science, Beijing, China, June 2011.
+
+2010 年
+
+Luo, L., Huo, B., Zhao, X., Yeung, J. (2010). The impact of trust and relationship commitment on 3PL integration and performance: A user perspective. Joint Conference of the 4th International Conference on Operations and Supply Chain Management and the 15th Asia Pacific Decision Sciences Institute, Hong Kong, Shunde, Guangzhou, China, July 2010.
+
+Huo, B., Lai, F., Zhao, X. (2010). Supply chain quality integration: A global empirical study. The 40th annual meeting of the Decision Sciences Institute, San Diego, USA, November 2010.
+
+Huo, B., Zhao, X. (2010). The impact of relationship commitment on supply chain integration and company performance. Joint Conference of the 4th International Conference on Operations and Supply Chain Management and the 15th Asia Pacific Decision Sciences Institute, Hong Kong, Shunde, Guangzhou, China, July 2010.
+
+Wang, Z., Huo, B., Qi, Y., Zhao, X. (2010). A resource-based view on enablers of supplier integration: Evidence from China. Joint Conference of the 4th International Conference on Operations and Supply Chain Management and the 15th Asia Pacific Decision Sciences Institute, Hong Kong, Shunde, Guangzhou, China, July 2010.
+
+2009 年
+
+Huo, B., Zhang, M., Zhao, X. (2009). The mediating effect of trust between relationship importance and supply chain integration: Evidences from China. The 40th annual meeting of the Decision Sciences Institute, New Orleans, Louisiana, USA, November 2009.
+
+Zhao, X., Huo, B., Selen, W., Yeung, J. (2009). The impact of ownership on relationship commitment and supply chain integration in China. Academy of Management Annual Meeting, Chicago, Illinois, USA, August 2009.
+
+Huo, B., Zhao, X., Flynn, B. B. (2009). Power used in Chinese supply chains: A taxonomy perspective. Academy of Management Annual Meeting, Chicago, Illinois, USA, August 2009.
+
+Huo, B., Zhang, M., Zhao, L., Zhao, X. (2009). Relationship management and supply chain integration: Literature review and a research framework. The Third International Conference on Operations and Supply Chain Management, Wuhan, China, July–August 2009.
+
+Qi, Y., Wang, Z., Huo, B., Yeung, H. (2009). Developing operations strategies in the supply chain context. The Third International Conference on Operations and Supply Chain Management, Wuhan, China, July–August 2009.
+
+2008 年
+
+Flynn, B. B., Huo, B., Zhao, X. (2008). Emergent supply chain patterns and their impact on performance. The 39th annual meeting of the Decision Sciences Institute, Louisiana, USA, November 2008.
+
+Zhao, X., Zhou, H., Huo, B. (2008). Business environment, supply chain information sharing and supply chain performance: An empirical study in China. Academy of Management Annual Meeting, Anaheim, California, USA, August 2008.
+
+Huo, B., Zhao, X., Selen, W., Yeung, J. (2008). The impact of relationship commitment and internal integration on external integration: Empirical evidence from China. The Second International Conference on Operations and Supply Chain Management, Taiwan, July–August 2008.
+
+2007 年
+
+Huo, B., Zhao, X., Yeung, J., Zhou, D. (2007). Supply chain integration and its impact on performance: Literature review. The First International Conference on Operations and Supply Chain Management in China, Xi'an, China, June 2007.
+
+Huo, B., Zhao, X., Yeung, J. (2007). The impact of power on relationship commitment in supply chains. The 9th International Conference of the Decision Sciences Institute, Bangkok, Thailand, July 2007.
+
+Zhao, X., Huo, B., Flynn, B., Yeung, J. (2007). Impact of power and relationship commitment on manufacturer-customer integration in a supply chain. The 2007 Academy of Management Annual Meeting, Philadelphia, USA, August 2007.
+
+2006 年
+
+Huo, B., Zhao, X., Nie, W. (2006). A taxonomy of supply chain integration in China. The 11th Annual Conference of Asia Pacific Decision Sciences Institute, Hong Kong, June 2006.
+
+2005 年
+
+Huo, B., Zhao, X., Yeung, J. (2005). Power, relationship commitment and supply chain integration between manufacturers and suppliers. The Fourth International Conference on Electronic Business, Hong Kong, December 2005.
+
+Yeung, J., Huo, B. (2005). The impact of power and relationship commitment on integrations between manufacturer and customer in a supply chain. Proceedings of the Fourth International Conference on Information and Management Sciences.
+
+Zhao, X., Nie, W., Huo, B., Yeung, J. (2005). The impact of supply chain integration on company performance and supply chain performance in China. The 65th Academy of Management Annual Meeting, Hawaii, USA, August 2005.
+
+Huo, B., Yeung, J., Zhao, X. (2005). Competitive hostility, operation priority and performance of logistics services providers in Hong Kong. The Fourth International Conference on Information and Management Sciences, Kunming, China, July 2005.
+
+2004 年
+
+Huo, B., Zhao, X., Yeung, J. (2004). Trust, relationship commitment and supply chain integrations in China. The Fourth International Conference on Electronic Business, Beijing, China, December 2004.
+
+2003 年
+
+Yeung, J., Zhao, X., Huo, B. (2003). Strategic postures of 3PL providers in Hong Kong. The 7th International Conference of the Decision Sciences Institute, Shanghai, China, July 2003.
