@@ -324,3 +324,12 @@ aside{overflow:hidden}aside nav{min-height:0;overflow:auto;scrollbar-width:thin;
 .rel7{display:grid;justify-items:start;gap:8px;margin:16px 0}.rel7 button{text-align:left}
 .sync{display:inline-block}.sync button{font-size:inherit}
 @media(max-width:710px){.projectNote .tools{column-gap:10px;row-gap:5px}.projectNote button{font-size:.82rem}.projectBrief .researchText{font-size:.91rem}}
+
+.dossier{border:1px solid var(--edge);border-radius:10px;overflow:hidden;margin:15px 0}.dossierHead{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap;color:var(--teal);padding:12px 15px;background:#eaf5f5}
+.dossier dl{display:grid;grid-template-columns:1fr 1fr;margin:0}.dossier dl>div{padding:11px 14px;border-top:1px solid var(--edge);min-width:0}.dossier .span2{grid-column:1/-1}.dossier dt,.dossier small,.dossier p,.muted{font-size:.85rem;color:var(--gray)}.dossier dd{margin:3px 0 0;overflow-wrap:anywhere}
+.dossier>p,.compare{padding:10px 15px}.compare{border-top:1px solid var(--edge)}.compare h4{margin:0 0 5px}.compare button{padding:12px 0;text-align:left;justify-content:space-between;width:100%;color:var(--teal);border-bottom:1px solid var(--edge)}.compare small,.gapLine small{display:block;margin-top:3px}
+.gapLine{display:grid;width:100%;gap:18px;grid-template-columns:125px 1fr 22px;align-items:start;text-align:left;border-bottom:1px solid var(--edge);padding:16px 24px;overflow-wrap:anywhere}
+.gapLine>span:first-child,.gapLine svg{color:var(--teal);font-size:.9rem}.gapLine:hover{background:#f3f9fa}.gapLine small{color:var(--gray)}.gapLine b{font-weight:600}
+.gboard select{max-width:160px;padding:7px 10px;border:1px solid var(--edge);border-radius:6px;background:white}
+.breakdown summary{padding:14px 24px;color:var(--teal);cursor:pointer}.locate,.proofNeed{font-size:.9rem;padding:10px 14px;background:#eaf5f5;line-height:1.75;white-space:pre-line;overflow-wrap:anywhere}.proofNeed{background:#fff6e6;color:#855620}
+@media(max-width:710px){.gapLine{grid-template-columns:1fr 22px;gap:6px;padding:12px 15px}.gapLine>span:nth-child(2){grid-column:1}.gapLine svg{grid-column:2;grid-row:1}.dossierHead{gap:4px}.gboard select{max-width:140px}}
