@@ -333,3 +333,21 @@ aside{overflow:hidden}aside nav{min-height:0;overflow:auto;scrollbar-width:thin;
 .gboard select{max-width:160px;padding:7px 10px;border:1px solid var(--edge);border-radius:6px;background:white}
 .breakdown summary{padding:14px 24px;color:var(--teal);cursor:pointer}.locate,.proofNeed{font-size:.9rem;padding:10px 14px;background:#eaf5f5;line-height:1.75;white-space:pre-line;overflow-wrap:anywhere}.proofNeed{background:#fff6e6;color:#855620}
 @media(max-width:710px){.gapLine{grid-template-columns:1fr 22px;gap:6px;padding:12px 15px}.gapLine>span:nth-child(2){grid-column:1}.gapLine svg{grid-column:2;grid-row:1}.dossierHead{gap:4px}.gboard select{max-width:140px}}
+
+.highlights15{overflow:hidden;margin-bottom:20px}.highlights15 h2{font-size:1.18rem}
+.highlights15>div:last-child{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0 24px 20px;gap:18px}
+.highlights15>div:last-child button{border-left:3px solid #5b9991;text-align:left;justify-content:space-between;padding:6px 10px 6px 14px}
+.highlights15>div:last-child button:hover{background:#f2f8f7}
+.highlights15 small,.proofStage{display:block;margin-top:3px;font-size:.82rem;color:var(--gray)}
+.highlights15 svg{color:var(--teal)}
+.accessList{margin:12px 20px;border:1px solid var(--edge);background:#f7f9fb;border-radius:10px;color:var(--gray);font-size:.86rem;overflow:hidden}
+.accessList summary{padding:11px 14px;cursor:pointer;list-style:disclosure-closed}
+.accessList[open] summary{list-style:disclosure-open}
+.accessList summary span{display:inline-flex;align-items:center;gap:6px;margin-right:16px;color:var(--ink);vertical-align:middle;font-weight:600}
+.accessList summary svg{width:16px}
+.accessList>div{padding:10px 14px;background:white;border-top:1px solid var(--edge);display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap}
+.accessList .link{font-size:.83rem;gap:3px}
+dialog .accessList{margin:14px 0}
+.proofStage{font-size:.76rem;margin:0 0 4px;color:var(--teal)}
+.pubproof img{width:104px;max-height:147px}
+@media(max-width:850px){.highlights15>div:last-child{grid-template-columns:1fr;gap:10px;padding:0 16px 15px}.accessList{margin:12px}.accessList summary span{margin-right:8px}.pubproof img{width:65px}}
