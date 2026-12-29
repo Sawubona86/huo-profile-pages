@@ -1,10 +1,10 @@
 ﻿霍宝锋教授公开论文题录
 
-本目录依据霍宝锋教授简历、研究所工作总结和科研项目进展报告整理。共 409 条，按类别和年份倒序排列。星号和期刊分级沿用简历标注。
+本目录依据霍宝锋教授简历、研究所工作总结和科研项目进展报告整理。共 410 条，按类别和年份倒序排列。星号和期刊分级沿用简历标注。
 
 会议论文按场次收录，同题在不同会议发表的分别列出。日期为会期，作者顺序不代表报告人。报告人和报告时间请以会议议程为准。
 
-外文期刊（200 条）
+外文期刊（201 条）
 
 2026 年
 
@@ -55,6 +55,8 @@ Chengjie Gao, Jiazhan Gao, Guihong Hua, Baofeng Huo, Xiaojing Liu. （2026）. E
 M. Nazam, M. Hashim, Baofeng Huo, M. Asif, M. A. Iqbal. （2026）. Modeling the Key Enablers of Industry 5.0 and Circular Supply Chain: A Way-Forward Towards Sustainable Development. Business Strategy and the Environment. （ABS3）
 
 Xingze Zhao, Yuxiao Ye, Yiting Han, Baofeng Huo. （2026）. Impact of informality on operational security in emerging markets. International Journal of Production Economics, 291, 109716. （ABS3）
+
+Hui Wang, Min Tian, Yaxian Wang, Baofeng Huo. （2026）. Between Cooperation and Competition: ESG Coopetition and Green Innovation in Supplier–Buyer Relationships. International Journal of Production Economics.
 
 Yiran Chen, Bo Li, Baofeng Huo. （2026）. Does buyer digitalization boost supplier efficiency? The role of supplier absorption capacity and common institutional investors. International Journal of Operations & Production Management, 1-25. （ABS4）
 
@@ -456,11 +458,11 @@ Jeff Hoi Yan Yeung, Willem Selen, Chee-Chuong Sum, Baofeng Huo. （2006）. Link
 
 霍宝锋, 缪林. （2026）. 风险规避驱动下出海企业供应链网络布局优化. 计算机集成制造系统, 1-31. （CCFT2期刊）
 
-张晓青, 苑希港, 陈佳佳, 魏强, 霍宝锋. （2026）. 考虑消费者隐私顾虑的消费品以旧换新定价策略研究. 中国管理科学, 34 （6）, 1-18. （基金委A级）
+张晓青, 苑希港, 陈佳佳, 魏强, 霍宝锋. （2026）. 考虑消费者隐私顾虑的消费品以旧换新定价策略研究. 中国管理科学, 34 （6）, 291-302. （基金委A级）
 
 华连连, 王宇, 李占峰, 霍宝锋. （2026）. 求同还是求异？供应链预付款融资策略选择研究. 系统工程, 44 （2）, 1-12. （基金委B级）
 
-叶雨潇, 范美微, 刘若蕾, 霍宝锋. （2026）. 产品责任实践对客户韧性的影响：客户投机行为的中介作用及公平不对称性的调节作用. 系统工程理论与实践, 46 （9）, 1-24. （基金委A级）
+叶雨潇, 范美微, 刘若蕾, 霍宝锋. （2026）. 产品责任实践对客户韧性的影响：客户投机行为的中介作用及公平不对称性的调节作用. 系统工程理论与实践, 46 （9）, 3789-3808. （基金委A级）
 
 李秋香, 张淑格, 霍宝锋, 毛照昉, 黄毅敏. （2026）. 供应链信号传递理论研究动态：视角、脉络、争鸣与盲区. 中国管理科学, 34 （5）, 1-24. （基金委A级）
 

@@ -335,7 +335,7 @@ aside{overflow:hidden}aside nav{min-height:0;overflow:auto;scrollbar-width:thin;
 @media(max-width:710px){.gapLine{grid-template-columns:1fr 22px;gap:6px;padding:12px 15px}.gapLine>span:nth-child(2){grid-column:1}.gapLine svg{grid-column:2;grid-row:1}.dossierHead{gap:4px}.gboard select{max-width:140px}}
 
 .highlights15{overflow:hidden;margin-bottom:20px}.highlights15 h2{font-size:1.18rem}
-.highlights15>div:last-child{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0 24px 20px;gap:18px}
+.highlights15>div:last-child{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:0 24px 20px;gap:18px}
 .highlights15>div:last-child button{border-left:3px solid #5b9991;text-align:left;justify-content:space-between;padding:6px 10px 6px 14px}
 .highlights15>div:last-child button:hover{background:#f2f8f7}
 .highlights15 small,.proofStage{display:block;margin-top:3px;font-size:.82rem;color:var(--gray)}
@@ -351,3 +351,34 @@ dialog .accessList{margin:14px 0}
 .proofStage{font-size:.76rem;margin:0 0 4px;color:var(--teal)}
 .pubproof img{width:104px;max-height:147px}
 @media(max-width:850px){.highlights15>div:last-child{grid-template-columns:1fr;gap:10px;padding:0 16px 15px}.accessList{margin:12px}.accessList summary span{margin-right:8px}.pubproof img{width:65px}}
+
+/* 2026 科技创新成就奖申报与合订本索引 */
+.awardShelf{padding:18px 22px 14px;border-bottom:1px solid var(--edge);background:#f8fbfc}
+.awardTitle,.awardNav{display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
+.awardTitle .link{font-size:1.08rem;font-weight:650;color:var(--nav);text-align:left}
+.awardDownloads{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin:14px 0}
+.awardDownloads a{justify-content:space-between;line-height:1.45;text-align:left;padding:12px 16px;border:1px solid var(--edge);border-radius:9px;background:#fff}
+.awardDownloads a:hover{border-color:var(--teal);background:#f2fbf9}
+.awardDownloads small{display:block;font-size:.89rem;margin-top:3px}
+.awardDownloads svg{color:var(--teal)}
+.awardNav .link,.awardShelf details .link{font-size:.9rem}
+.awardShelf details{margin-top:10px;color:var(--gray);font-size:.9rem}
+.awardShelf summary{cursor:pointer;font-weight:550;width:fit-content}
+.awardShelf details p{margin-top:8px}
+.awardTabs{flex-wrap:wrap}
+.direct .pageRef{font-weight:600}
+@media(max-width:650px){
+ .awardShelf{padding:14px}
+ .awardTitle{gap:4px}
+ .awardDownloads{grid-template-columns:1fr}
+ .awardDownloads a{padding:9px 12px;font-size:.93rem}
+ .awardDownloads span{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px}
+ .awardDownloads small{margin:0}
+ .awardNav{gap:7px 14px}
+}
+
+.annualRelease{border-bottom:1px solid var(--edge);padding:18px 25px;display:grid;gap:12px}
+.annualRelease h3{font-size:1.1rem;line-height:1.5}
+.annualRelease p{font-size:.92rem;margin:4px 0;color:var(--gray);line-height:1.6}
+.annualRelease .tools{gap:12px;flex-wrap:wrap}
+@media(max-width:700px){.annualRelease{padding:14px}.annualRelease .tools{gap:8px}}
